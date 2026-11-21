@@ -1,83 +1,105 @@
-baseURL = 'https://paulbrown.net/'
-locale = 'en-us'
-title = 'The Firelight Studio'
-
-theme = 'embrace'
+title = 'Paul Brown Massage Therapy'
 mainsections = ['writings', 'about', 'announcements', 'services']
 copyright = '2000-2026 Paul Brown. All rights reserved.'
 ignoreFiles = ['^/prompts/', '^/data/hold/']
 
+baseURL = 'https://paulbrown.net/'
+locale = 'en-us'
+theme = 'embrace'
+
 [security]
-  [security.exec]
-    allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']
+[security.exec]
+allow = ['^(dart-)?sass$', '^go$', '^git$', '^node$', '^postcss$', '^tailwindcss$']
 
 [services]
-  [services.googleAnalytics]
-    id = 'G-TXTMX6EYGG'
-    ID = 'G-TXTMX6EYGG'
+[services.googleAnalytics]
+id = 'G-TXTMX6EYGG'
+ID = 'G-TXTMX6EYGG'
 
 [params]
 googleAnalytics = "G-TXTMX6EYGG"
 formspree-id = "d1e56c593add42fb956d7a42113c96bc"
 colorMood = "theme-dorothy"
-subtitle = "by Paul Brown Massage Therapy"
-tagline = 'Expert Medical Massage Therapist in Arden-Arcade, Sacramento'
+subtitle = "at the Firelight Studio"
+tagline = 'Expert Medical Massage Therapist in Downtown Old Sacramento'
 description = 'Paul Brown, CMT is a licensed massage therapist in Sacramento, California specializing in medical massage therapy, myofascial release, and sports massage.'
-  [params.business]
-  type = ['HealthAndBeautyBusiness', 'MedicalBusiness']
-  name = 'The Firelight Studio at Paul Brown Massage Therapy'
-  image = 'images/png/paul-brown-massage-therapy-logo.png'
-  email = 'paul@paulbrown.net'
-  telephone = '916-534-8772'
-  priceRange = '$$'
-  paymentAccepted = ['Cash', 'Visa', 'Mastercard', 'Amex', 'HSA', 'FSA', 'Bitcoin', 'CashApp', 'PayPal', 'Venmo', 'Zelle', 'ACH']
-  conditions = ['Back Pain', 'Neck Pain', 'Carpal Tunnel Syndrome', 'Fibromyalgia', 'Hip Pain', 'Anxiety', 'Depression', 'Frozen Shoulder', 'Plantar Fasciitis']
-  [params.business.address]
-  streetAddress = '947 Enterprise Drive, Suite 20'
-  addressLocality = 'Sacramento'
-  addressRegion = 'CA'
-  postalCode = '95825'
-  addressCountry = 'US'
-  [params.business.geo]
-  latitude = 38.6037
-  longitude = -121.4045
-  [[params.business.openingHours]]
-  days = ['Monday']
-  opens = '12:00'
-  closes = '21:00'
-  [[params.business.openingHours]]
-  days = ['Tuesday']
-  opens = '09:00'
-  closes = '19:00'
-  [[params.business.openingHours]]
-  days = ['Wednesday']
-  opens = '09:00'
-  closes = '21:00'
-  [[params.business.openingHours]]
-  days = ['Thursday']
-  opens = '10:00'
-  closes = '20:00'
-  [[params.business.openingHours]]
-  days = ['Friday']
-  opens = '10:00'
-  closes = '20:00'
-  [[params.business.openingHours]] 
-  days = ['Saturday']
-  opens = '10:00'
-  closes = '20:00'
- 
-  [module.hugoVersion]
-    extended = true
-    min = '0.146.0'
-  [[module.mounts]]
-    source = 'assets'
-    target = 'assets'
-  [[module.mounts]]
-    source = 'themes\embrace\assets'
-    target = 'assets'
-  [[module.mounts]]
-    source = 'node_modules/@material-design-icons/svg/round'
-    target = 'assets/svg'
+[params.business]
+type = ['HealthAndBeautyBusiness', 'MedicalBusiness']
+name = 'Paul Brown Massage Therapy'
+image = 'images/png/paul-brown-massage-therapy-logo.png'
+email = 'paul@paulbrown.net'
+telephone = '916-534-8772'
+priceRange = '$$$'
+paymentAccepted = [
+  'Cash',
+  'Visa',
+  'Mastercard',
+  'Amex',
+  'HSA',
+  'FSA',
+  'Bitcoin',
+  'CashApp',
+  'PayPal',
+  'Venmo',
+  'Zelle',
+  'ACH',
+]
+conditions = [
+  'Back Pain',
+  'Neck Pain',
+  'Carpal Tunnel Syndrome',
+  'Fibromyalgia',
+  'Hip Pain',
+  'Anxiety',
+  'Depression',
+  'Frozen Shoulder',
+  'Plantar Fasciitis',
+]
+[params.business.address]
+streetAddress = '1207 Front Street, Suite 14'
+addressLocality = 'Sacramento'
+addressRegion = 'CA'
+postalCode = '95814'
+addressCountry = 'US'
+[params.business.geo]
+latitude = 38.581014
+longitude = -121.506772
+[[params.business.openingHours]]
+days = ['Monday']
+opens = '12:00'
+closes = '21:00'
+[[params.business.openingHours]]
+days = ['Tuesday']
+opens = '09:00'
+closes = '19:00'
+[[params.business.openingHours]]
+days = ['Wednesday']
+opens = '09:00'
+closes = '21:00'
+[[params.business.openingHours]]
+days = ['Thursday']
+opens = '10:00'
+closes = '20:00'
+[[params.business.openingHours]]
+days = ['Friday']
+opens = '10:00'
+closes = '20:00'
+[[params.business.openingHours]]
+days = ['Saturday']
+opens = '10:00'
+closes = '20:00'
+[module.hugoVersion]
+extended = true
+min = '0.170.0'
+[[module.mounts]]
+source = 'assets'
+target = 'assets'
+[[module.mounts]]
+source = 'themes\embrace\assets'
+target = 'assets'
+[[module.mounts]]
+source = 'node_modules/@material-design-icons/svg/round'
+target = 'assets/svg'
 
 [[menu.cta]]
 name = 'Book Now'
@@ -88,31 +110,30 @@ icon = 'event'
 class = 'glass-button-primary font-bold italic'
 
 [[menu.cta]]
-name='sms'
-url='sms:9165348772'
-weight=20
+name = 'sms'
+url = 'sms:9165348772'
+weight = 20
 [menu.cta.params]
-icon='sms'
-class='glass-button-primary'
+icon = 'sms'
+class = 'glass-button-primary'
 
 [[menu.cta]]
-name='phone'
-url='tel:9165348772'
-weight=30
+name = 'phone'
+url = 'tel:9165348772'
+weight = 30
 [menu.cta.params]
-icon='phone'
-class='glass-button-primary'
+icon = 'phone'
+class = 'glass-button-primary'
 
 [[menu.cta]]
-name='Location'
-identifier='location'
-url='/location'
-title='Where is Paul Located?'
-weight=90
+name = 'Location'
+identifier = 'location'
+url = '/location'
+title = 'Where is Paul Located?'
+weight = 90
 [menu.cta.params]
 icon = 'map'
 class = 'glass-button-primary'
-
 
 
 [[menu.main]]
@@ -138,47 +159,47 @@ icon = 'credit_card'
 
 [[menu.main]]
 name = "Services"
-identifier = 'services' 
+identifier = 'services'
 weight = 35
 url = '/services'
 [menu.main.params]
 icon = 'info'
 
 [[menu.main]]
-name="Release: Zero Point AMFR"
-identifier='release'
-parent='services'
-weight=10
-url="/services/pain-relief/"
+name = "Release: Zero Point AMFR"
+identifier = 'release'
+parent = 'services'
+weight = 10
+url = "/services/pain-relief/"
 [menu.main.params]
-icon='clean_hands'
+icon = 'clean_hands'
 
 [[menu.main]]
-name="Refresh: Tidal Wave Relaxation"
-identifier='refresh'
-parent='services'
-weight=20
-url="/services/relaxation/"
+name = "Refresh: Tidal Wave Relaxation"
+identifier = 'refresh'
+parent = 'services'
+weight = 20
+url = "/services/relaxation/"
 [menu.main.params]
-icon='waves'
+icon = 'waves'
 
 [[menu.main]]
-name='Relate: Couples Massage Workshop'
-identifier='relate'
-parent='services'
-weight=30
-url="/services/couples-massage-workshop/"
+name = 'Relate: Couples Massage Workshop'
+identifier = 'relate'
+parent = 'services'
+weight = 30
+url = "/services/couples-massage-workshop/"
 [menu.main.params]
-icon='diversity_1'
+icon = 'diversity_1'
 
 [[menu.main]]
-name="Recharge: Winner's Circle Sport"
-identifier='recharge'
-parent='services'
-weight=40
-url="/services/sports-massage/"
+name = "Recharge: Winner's Circle Sport"
+identifier = 'recharge'
+parent = 'services'
+weight = 40
+url = "/services/sports-massage/"
 [menu.main.params]
-icon='directions_run'
+icon = 'directions_run'
 
 [[menu.main]]
 name = 'Writings'
@@ -186,7 +207,7 @@ identifier = 'writings'
 weight = 40
 url = '/writings'
 [menu.main.params]
-icon='book'
+icon = 'book'
 
 [[menu.main]]
 name = 'About'
@@ -199,71 +220,71 @@ icon = 'question_answer'
 name = 'Meet Paul Brown, CMT'
 url = '/about'
 parent = 'about'
-weight=5
+weight = 5
 [menu.main.params]
 icon = 'person'
 
 [[menu.main]]
-name='How To Massage Prep'
-url='/about/massage-prep/'
-parent='about'
+name = 'How To Massage Prep'
+url = '/about/massage-prep/'
+parent = 'about'
 [menu.main.params]
-icon='question_answer'
+icon = 'question_answer'
 [[menu.main]]
-name="Free Massage"
-url='/about/free-massage/'
-parent='about'
+name = "Free Massage"
+url = '/about/free-massage/'
+parent = 'about'
 [menu.main.params]
-icon='question_answer'
-class='hover:cs-anim-wiggle'
+icon = 'question_answer'
+class = 'hover:cs-anim-wiggle'
 
 [[menu.main]]
 
-name='Advanced Table'
-url='/about/advanced-table'
-parent='about'
+name = 'Advanced Table'
+url = '/about/advanced-table'
+parent = 'about'
 [[menu.main]]
-name='SMS Terms'
-parent='about'
-url='/about/sms'
+name = 'SMS Terms'
+parent = 'about'
+url = '/about/sms'
 [menu.main.params]
 icon = 'handshake'
 [[menu.main]]
-name='Terms of Service'
-parent='about'
-url='/about/tos'
+name = 'Terms of Service'
+parent = 'about'
+url = '/about/tos'
 [menu.main.params]
 icon = 'handshake'
 [[menu.main]]
-name='Appointment Policies'
-parent='about'
-url='/about/appointment-policies'
+name = 'Appointment Policies'
+parent = 'about'
+url = '/about/appointment-policies'
 [[menu.main]]
-name='Accepted Payments'
-parent='about'
-url='/about/accepted-payments'
+name = 'Accepted Payments'
+parent = 'about'
+url = '/about/accepted-payments'
 [menu.main.params]
 icon = 'payments'
 [[menu.main]]
-name='The Shoulder'
+name = 'The Shoulder'
 identifier = 'shoulder'
 parent = 'writings'
 url = '/shoulder'
-weight=10
+weight = 10
 
 [markup]
 [markup.goldmark]
-    [markup.goldmark.renderer]
-      hardWraps = false
-      unsafe = true
-      xhtml = false
+[markup.goldmark.renderer]
+hardWraps = false
+unsafe = true
+xhtml = false
 
 [build]
-  [build.buildStats]
-    enable = true
-  [[build.cachebusters]]
-    source = 'assets/notwatching/hugo_stats\.json'
-    target = 'css'
-  [[build.cachebusters]]
-    source = 'tailwind\.config\.js'
-    target = 'css'
+[build.buildStats]
+enable = true
+[[build.cachebusters]]
+source = 'assets/notwatching/hugo_stats\.json'
+target = 'css'
+[[build.cachebusters]]
+source = 'tailwind\.config\.js'
+target = 'css'

@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "npx concurrently \"hugo server -D\" vite",
-    "build": "vite build",
-    "preview": "vite preview",
+    "build": "vp build",
+    "preview": "vp preview",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "links:check": "node scripts/apply-cross-links.mjs",
-    "links:apply": "node scripts/apply-cross-links.mjs --apply"
+    "links:apply": "node scripts/apply-cross-links.mjs --apply",
+    "prepare": "vp config"
   },
   "dependencies": {
     "@casoon/atlas": "^0.2.0",
@@ -29,6 +30,17 @@
     "prettier": "^3.9.6",
     "prettier-plugin-go-template": "^0.0.15",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.0.2"
+    "vite": "npm:@voidzero-dev/vite-plus-core@0.3.3",
+    "vite-plus": "0.3.3"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@0.3.3"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": "12.2.3",
+      "onFail": "download"
+    }
   }
 }

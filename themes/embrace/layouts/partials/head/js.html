@@ -1,7 +1,8 @@
-{{ $opts := dict 
-    "targetPath" "js/main.js" 
-    "minify" (not hugo.IsServer)
-    "loaders" (dict ".woff2" "dataurl" ".woff" "dataurl") 
-}}
-{{ $js := resources.Get "js/main.js" | js.Build $opts | fingerprint }}
+{{ if hugo.IsServer }}
+<script type="module" src="http://localhost:5173/@vite/client"></script>
+<script type="module" src="http://localhost:5173/themes/embrace/assets/js/main.js"></script>
+{{ else }} {{ $opts := dict "targetPath" "js/main.js" "minify" (not hugo.IsServer) "loaders" (dict
+".woff2" "dataurl" ".woff" "dataurl") }} {{ $js := resources.Get "js/main.js" | js.Build $opts |
+fingerprint }}
 <script src="{{ $js.RelPermalink }}" defer></script>
+{{ end }}

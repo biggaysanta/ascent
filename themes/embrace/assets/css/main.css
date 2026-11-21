@@ -127,7 +127,7 @@
 
 /* Invisible hover bridge between parent link and submenu */
 #main-nav .nav-submenu::before {
-  content: '';
+  content: "";
   position: absolute;
   top: -0.5rem;
   left: 0;
@@ -203,7 +203,6 @@
   @apply scale-95 elevation-1;
 }
 
-
 :root {
   html {
     /* 1. The "Safety Net" (Solid Color) */
@@ -242,19 +241,18 @@ textarea:focus-visible:hover,
   outline-color: color-mix(in oklch, var(--color-tertiary) 30%, transparent);
 }
 
-.menu-item>.submenu {
+.menu-item > .submenu {
   display: none;
 }
 
-.menu-item:active>.submenu,
-.menu-item:focus-within>.submenu,
-.menu-item>a:active+.submenu,
-.menu-item>a:focus+.submenu {
+.menu-item:active > .submenu,
+.menu-item:focus-within > .submenu,
+.menu-item > a:active + .submenu,
+.menu-item > a:focus + .submenu {
   display: flex;
 }
 
 @media (prefers-reduced-motion: reduce) {
-
   *,
   *::before,
   *::after {
@@ -265,54 +263,42 @@ textarea:focus-visible:hover,
   }
 }
 
-.content-shell
-{
+.content-shell {
   display: block;
 }
 
-.content-column
-{
+.content-column {
   position: relative;
   z-index: 1;
   min-width: 0;
 }
 
-.side-column
-{
+.side-column {
   position: relative;
   z-index: 0;
 }
 
-
-@media (min-width: 768px)
-{
-  .content-shell
-  {
+@media (min-width: 768px) {
+  .content-shell {
     display: grid;
     grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr);
     gap: 2rem;
     align-items: start;
   }
 
-  .side-column
-  {
+  .side-column {
     position: relative;
     min-height: 100%;
   }
-
-
 }
 
-@media (max-width: 767px)
-{
-  .side-column
-  {
+@media (max-width: 767px) {
+  .side-column {
     position: relative;
     width: 100%;
   }
 
-  .content-column
-  {
+  .content-column {
     position: relative;
     z-index: 1;
   }
@@ -329,30 +315,28 @@ textarea:focus-visible:hover,
   --elevation-4: var(--drop-shadow-lg), var(--drop-shadow-xl), var(--drop-shadow-2xl);
   --elevation-5: var(--drop-shadow-xl), var(--drop-shadow-2xl), box-shadow: 0px 34px 34px 0.18;
 
-
-
   /* Fluid Text Scale (25% Proportionally Scaled, Min Viewport: 320px, Max Viewport: 1920px+) */
-  --text-3xs: clamp(0.40rem, 0.38rem + 0.10vw, 0.48rem);
+  --text-3xs: clamp(0.4rem, 0.38rem + 0.1vw, 0.48rem);
   --text-2xs: clamp(0.48rem, 0.44rem + 0.12vw, 0.55rem);
-  --text-xs: clamp(0.60rem, 0.56rem + 0.15vw, 0.65rem);
-  --text-sm: clamp(0.68rem, 0.62rem + 0.20vw, 0.75rem);
+  --text-xs: clamp(0.6rem, 0.56rem + 0.15vw, 0.65rem);
+  --text-sm: clamp(0.68rem, 0.62rem + 0.2vw, 0.75rem);
   --text-base: clamp(0.78rem, 0.72rem + 0.25vw, 0.88rem);
   --text-lg: clamp(0.85rem, 0.78rem + 0.35vw, 0.98rem);
   --text-xl: clamp(0.95rem, 0.86rem + 0.45vw, 1.15rem);
-  --text-2xl: clamp(1.10rem, 0.98rem + 0.65vw, 1.38rem);
-  --text-3xl: clamp(1.30rem, 1.15rem + 0.90vw, 1.70rem);
-  --text-4xl: clamp(1.55rem, 1.35rem + 1.30vw, 2.25rem);
-  --text-5xl: clamp(1.90rem, 1.60rem + 1.80vw, 3.00rem);
-  --text-6xl: clamp(2.30rem, 1.90rem + 2.50vw, 3.75rem);
-  --text-7xl: clamp(2.70rem, 2.20rem + 3.30vw, 4.50rem);
-  --text-8xl: clamp(3.10rem, 2.50rem + 4.20vw, 5.50rem);
-  --text-9xl: clamp(3.50rem, 2.80rem + 5.20vw, 6.50rem);
-  --font-display: 'Alegreya', sans-serif;
-  --font-body: 'PathwayExtreme', Newsreader, serif;
-  --font-accent: 'Luxurious Roman', serif;
-  --font-icons: 'Material Symbols Outlined', serif;
-  --font-italic: 'Newsreader-Italic', 'PathwayExtreme-Italic', 'Alegreya-Italic', serif;
-  --bg-image: url('/svg/bg-mesh.svg');
+  --text-2xl: clamp(1.1rem, 0.98rem + 0.65vw, 1.38rem);
+  --text-3xl: clamp(1.3rem, 1.15rem + 0.9vw, 1.7rem);
+  --text-4xl: clamp(1.55rem, 1.35rem + 1.3vw, 2.25rem);
+  --text-5xl: clamp(1.9rem, 1.6rem + 1.8vw, 3rem);
+  --text-6xl: clamp(2.3rem, 1.9rem + 2.5vw, 3.75rem);
+  --text-7xl: clamp(2.7rem, 2.2rem + 3.3vw, 4.5rem);
+  --text-8xl: clamp(3.1rem, 2.5rem + 4.2vw, 5.5rem);
+  --text-9xl: clamp(3.5rem, 2.8rem + 5.2vw, 6.5rem);
+  --font-display: "Alegreya", sans-serif;
+  --font-body: "PathwayExtreme", Newsreader, serif;
+  --font-accent: "Luxurious Roman", serif;
+  --font-icons: "Material Symbols Outlined", serif;
+  --font-italic: "Newsreader-Italic", "PathwayExtreme-Italic", "Alegreya-Italic", serif;
+  --bg-image: url("/svg/bg-mesh.svg");
 
   @keyframes shift-y {
     from {
@@ -386,25 +370,25 @@ textarea:focus-visible:hover,
 
   @keyframes slide-out-right {
     from {
-      transform: translateX(0),
-        opacity: 1;
-
+      transform: translateX(0);
+      opacity: 1;
     }
 
     to {
-      transform: translateX(100%) opacity: 0;
+      transform: translateX(100%);
+      opacity: 0;
     }
   }
 
   @keyframes slide-in-left {
     from {
-      transform: translateX(-100%),
-        opacity: 0;
+      transform: translateX(-100%);
+      opacity: 0;
     }
 
     to {
-      transform: translateX(0),
-        opacity: 1;
+      transform: translateX(0);
+      opacity: 1;
     }
   }
 }
@@ -416,7 +400,9 @@ html {
     var(--bg-image),
     linear-gradient(in oklch to bottom, var(--color-background) 50%, var(--color-secondary) 95%);
   background-repeat: repeat, no-repeat;
-  background-size: 500px 500px, cover;
+  background-size:
+    500px 500px,
+    cover;
   /* Adjust 300px to scale your mesh size */
   background-blend-mode: soft-light;
   /* Blends the texture subtly */
@@ -447,9 +433,7 @@ html {
   isolation: isolate;
   background:
     radial-gradient(circle at 50% 0%, rgb(255 255 255 / 0.24), transparent 30%),
-    linear-gradient(180deg,
-      var(--rays-top, --color-primary),
-      var(--rays-bottom, --color-secondary));
+    linear-gradient(180deg, var(--rays-top, --color-primary), var(--rays-bottom, --color-secondary));
 }
 
 .light-rays::before,
@@ -478,7 +462,6 @@ html {
 }
 
 @keyframes light-rays-sway {
-
   0%,
   100% {
     transform: translateX(-50%) rotate(-7deg);
@@ -490,19 +473,11 @@ html {
 }
 
 @media (prefers-reduced-motion: reduce) {
-
   .light-rays::before,
   .light-rays::after {
     animation: none;
   }
 }
-
-
-
-
-
-
-
 
 @utility elevation-0 {
   filter: drop-shadow(var(--elevation-0));
@@ -537,7 +512,6 @@ html {
   [x-cloak] {
     display: none !important;
   }
-  
 
   a {
     @apply hover:border hover:border-tertiary/20 hover:elevation-3 hover:outline-2 hover:outline-offset-2 hover:outline-tertiary;
@@ -643,7 +617,6 @@ html {
     flex-shrink: 2;
     font-size: var(--text-2xs);
     line-height: var(--tw-leading, var(--text-sm--line-height));
-
   }
 
   .page-item {
@@ -653,7 +626,6 @@ html {
   .disabled {
     @apply grayscale pointer-events-none;
   }
-
 }
 
 @view-transition {
@@ -670,7 +642,8 @@ html {
 }
 
 @layer components {
-  .location {}
+  .location {
+  }
 
   .glass-header {
     @apply glass-panel-primary;
@@ -685,9 +658,15 @@ html {
   .cycling-gradient {
     /* 1. Define the gradient (doubled for a seamless loop) */
 
-    background:
-      linear-gradient(in oklch to left,
-        transparent 0%, var(--color-primary) 15%, var(--color-secondary) 25%, var(--color-tertiary) 50%, var(--color-secondary) 75%, transparent 100%);
+    background: linear-gradient(
+      in oklch to left,
+      transparent 0%,
+      var(--color-primary) 15%,
+      var(--color-secondary) 25%,
+      var(--color-tertiary) 50%,
+      var(--color-secondary) 75%,
+      transparent 100%
+    );
 
     /* 2. Stretch the background to 200% width */
     background-size: 100% 200%;
@@ -697,8 +676,6 @@ html {
     /* 3. Apply the animation */
     animation: sideways-scroll 10s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate;
   }
-
-
 }
 
 /* Option 2: SVG Displacement */
@@ -727,7 +704,9 @@ html {
     position: absolute;
     inset: 0;
     border-radius: inherit;
-    box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4), inset 0 -1px 1px rgba(0, 0, 0, 0.1);
+    box-shadow:
+      inset 0 1px 1px rgba(255, 255, 255, 0.4),
+      inset 0 -1px 1px rgba(0, 0, 0, 0.1);
     backdrop-filter: brightness(1.1) contrast(1.2);
     pointer-events: none;
   }

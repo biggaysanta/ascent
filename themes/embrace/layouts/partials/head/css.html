@@ -1,5 +1,6 @@
-{{ $options := dict "optimize" true }}
-{{ $style := resources.Get "/css/main.css" |
-               css.TailwindCSS $options |
-               resources.Fingerprint "sha256" }}
-<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{ if hugo.IsServer }}
+<link rel="stylesheet" href="http://localhost:5173/themes/embrace/assets/css/main.css" />
+{{ else }} {{ $options := dict "optimize" true }} {{ $style := resources.Get "/css/main.css" |
+css.TailwindCSS $options | resources.Fingerprint "sha256" }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}" />
+{{ end }}

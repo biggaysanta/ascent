@@ -1,0 +1,20 @@
+services:
+  site:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /workspace
+    command: >-
+      sh -c "npx --yes concurrently 'hugo server -D --bind 0.0.0.0' 'vp dev --host 0.0.0.0'"
+    ports:
+      - "1313:1313"
+      - "5173:5173"
+    volumes:
+      - .:/workspace
+      - node_modules:/workspace/node_modules
+    environment:
+      HUGO_CACHEDIR: /tmp/hugo_cache
+    init: true
+
+volumes:
+  node_modules:
