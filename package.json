@@ -30,11 +30,11 @@
     "prettier": "^3.9.6",
     "prettier-plugin-go-template": "^0.0.15",
     "tailwindcss": "^4.3.3",
-    "vite": "npm:@voidzero-dev/vite-plus-core@0.3.3",
+    "vite": "npm:@voidzero-dev/vite-plus-core@^1.0.0",
     "vite-plus": "0.3.3"
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@0.3.3"
+    "vite": "npm:@voidzero-dev/vite-plus-core@^1.8.0"
   },
   "devEngines": {
     "packageManager": {
