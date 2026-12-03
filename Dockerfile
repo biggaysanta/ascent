@@ -25,4 +25,4 @@ COPY . .
 ENV HUGO_CACHEDIR=/tmp/hugo_cache
 EXPOSE 1313 5173
 
-CMD ["sh", "-c", "npx --yes concurrently 'hugo server -D --bind 0.0.0.0' 'vp dev --host 0.0.0.0'"]
+CMD ["sh", "-c", "npx --yes concurrently 'hugo server -D -E -F --bind 0.0.0.0' 'vp build'"]
