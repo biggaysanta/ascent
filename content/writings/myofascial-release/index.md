@@ -1,11 +1,11 @@
 ---
 title: "Myofascial Release Therapy: What You Need to Know"
 date: "2023-06-09"
-categories: 
+categories:
   - "anatomy"
   - "massage"
   - "technique"
-tags: 
+tags:
   - "deep-tissue-massage"
   - "medical-massage"
   - "myofascial-release"
@@ -19,7 +19,7 @@ aliases:
 
 [Myofascial Release Therapy](https://paulbrown.net/what-is-myofascial-therapy/) (MRT) is a type of massage that focuses on releasing tension in the fascia, the connective tissue that surrounds your muscles and organs. Myofascia is myo- = muscle, and fascia = connective tissue, specifically the connective tissue involving your muscles and tendons. MRT is a specific technique used in massage therapy to apply gentle pressure to the fascia to help it decrease tension and improve range of motion.
 
-##  What is the fascia?
+## What is the fascia?
 
 ![image of fascia, which myofascia release helps unwind and heal](images/1_rdOHx5o1uudK5leiUJqDfA-650x325-1.jpeg)
 
@@ -35,7 +35,7 @@ Fascia is made up of two main components:
 
 When the fascia becomes tight or restricted, it can cause pain and limit your range of motion.
 
-##  What is Myofascial Release Therapy
+## What is Myofascial Release Therapy
 
 ![A myofascial release stretch](images/myofascial-release-edited.jpg)
 
@@ -79,7 +79,7 @@ MRT can be used to treat a variety of conditions, including:
 
 Typically, MFT is performed on a [massage table](https://paulbrown.net/no-more-low-back-pain/)  that has been lowered more than it would normally be for a Swedish Massage.  This is to ensure that the MT's legs and hips can really provide more power to the hands.
 
-##  How does Myofascial Release work
+## How does Myofascial Release work
 
 Myofascial release is a specific technique used in myofascial therapy to apply gentle pressure to the fascia to help it release tension. The therapist will use their hands to apply pressure to the fascia in a slow, sustained manner. This pressure helps to break up the adhesions and scar tissue that can cause the fascia to become tight.
 
@@ -121,7 +121,7 @@ This type of therapy can offer a number of benefits, including:
 
 - improved mood
 
-##  Why choose me as your Myofascial Therapist?
+## Why choose me as your Myofascial Therapist?
 
 You've come to the right place, as I've been a Myofascial Release Therapist since 2003. In fact, I’m a walking anatomy encyclopedia, in the best way. Given that, I use this knowledge to guide you through the process of MRT, by explaining what and why, and coaching your breath work. My unique approach to this style of massage is unmatched in this region and will achieve the results you seek. Come and see. You. Don't. Have. To. Hurt.
 
@@ -154,4 +154,3 @@ Myofascial therapy is generally safe for most people. However, it is important t
 ### Myofascial Release Therapy is safe and effective at relieving pain and restoring range of motion, improving your quality of life!
 
 [Book your Myofascial Release Session Today](https://vagaro.com/firelightstudio/service/26506/myofascial-therapy)
-

@@ -1,10 +1,10 @@
 ---
 title: "What is Myofascial Therapy?"
 date: "2021-09-15"
-categories: 
+categories:
   - "massage"
   - "technique"
-tags: 
+tags:
   - "deep-tissue"
   - "deep-tissue-massage"
   - "massage"
@@ -37,5 +37,3 @@ The purpose of cross fiber friction is to reduce pain and adhesions through two 
 Using LR and CFF within our signature [Zero Point Advanced Myofascial Release](/services/pain-relief/), a [well-trained massage therapist](/about/) can effect great change in a short amount of time.
 
 If you are experiencing myofascial pain or discomfort, you can obtain great benefit through our [Pain Relief Myofascial Therapy](/services/pain-relief/)! Call or Text [916-534-8772](tel:9165348772) or [book your session online](https://vagaro.com/firelightstudio) today!
-
-

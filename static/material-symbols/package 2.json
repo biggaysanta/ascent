@@ -5,10 +5,7 @@
   "main": "index.css",
   "sass": "index.scss",
   "types": "index.d.ts",
-  "files": [
-    "index.d.ts",
-    "*.{css,scss,woff2}"
-  ],
+  "files": ["index.d.ts", "*.{css,scss,woff2}"],
   "scripts": {
     "build": "sass --no-source-map --no-error-css ."
   },

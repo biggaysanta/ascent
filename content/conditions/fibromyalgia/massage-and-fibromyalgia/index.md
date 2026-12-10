@@ -1,9 +1,9 @@
 ---
 title: "Massage and Fibromyalgia"
 date: "2022-11-06"
-categories: 
+categories:
   - "massage"
-tags: 
+tags:
   - "fibromyalgia"
 aliases:
   - /massage-and-fibromyalgia/
@@ -27,4 +27,3 @@ Key Points:
 Join me to learn about self-care, massage, dealing with chronic pain, depression, and anxiety
 
 [](https://wa.me/+1-916-534-8772)[](https://m.me/paulbrowncmt)[](https://facebook.com/paulbrowncmt)[](https://www.tiktok.com/@paulpvbrown)Get Healthy Top 10 Recipes Meal Prep Healthy Living Resources
-

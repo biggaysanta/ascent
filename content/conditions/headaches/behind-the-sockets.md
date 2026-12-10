@@ -5,22 +5,23 @@ draft: false
 slug: "headache-behind-eye-causes-myofascial-relief"
 description: "Explore the anatomical causes of pain behind the eyes. Learn how trigger points in the SCM, suboccipital muscles, and cervical fascia can refer pain into the orbit."
 categories:
-- "Clinical Insights"
-- "Headache Management"
+  - "Clinical Insights"
+  - "Headache Management"
 tags:
-- "headache behind eye"
-- "retro-orbital pain"
-- "trigger points"
-- "myofascial release"
-- "sternocleidomastoid"
+  - "headache behind eye"
+  - "retro-orbital pain"
+  - "trigger points"
+  - "myofascial release"
+  - "sternocleidomastoid"
 author: "Paul Brown, CMT"
 cta-booking-url: "[PLACEHOLDER_BOOKING_URL]"
 cta-egift-url: "[PLACEHOLDER_EGIFT_URL]"
 business-address: "[PLACEHOLDER_BUSINESS_ADDRESS]"
 related-posts:
-- "tension-headache-causes-myofascial-relief"
-- "neck-massage-cervicogenic-headache-relief"
+  - "tension-headache-causes-myofascial-relief"
+  - "neck-massage-cervicogenic-headache-relief"
 ---
+
 Behind the Sockets: Decoding and Relieving Pain Behind the Eye
 Few forms of head pain are as disorienting as retro-orbital pain—a localized sensation of deep pressure, throbbing, or aching situated directly behind
 one or both eye sockets. Sufferers often assume this pain indicates a primary ocular problem, rushing to schedule eye exams or updating optical
@@ -61,25 +62,26 @@ Retro-Orbital Pain Pattern: Deep Focal Compression Originating from Cervicofacia
 </text>
 </svg>
 Key Muscular Culprits Referring Pain Behind the Eye
-1. Musculus Sternocleidomastoideus (SCM - Sternal Head): The sternal division of the SCM is famous in clinical bodywork for its ability to
-project intense, deep pain directly into the orbital socket, above the eyebrow ridge, and across the maxilla (cheekbone).
-2. Musculus Splenius Cervicis (Splenius Cervicis): Located deep in the upper back and side of the neck. Trigger points in its upper fibers
-project pain directly through the center of the head, bursting behind the eyeball.
-3. Musculus Temporalis (Temporalis): The anterior (front) fibers of this chewing muscle refer pain downward and forward into the orbital rim
-and upper teeth.
-4. Musculi Suboccipitales (Suboccipital Group): Shortened suboccipitals compress the nervus occipitalis major, causing pain that loops up
-over the cranium to anchor behind the eye.
-Clinical Research Supporting Soft-Tissue Treatment
-Medical research validates the link between pericranial myofascial trigger points and orbital pain. A study published in Pain demonstrated that active
-trigger points in the SCM and suboccipital muscles reproduce referred pain in the eye and forehead regions in over 70% of evaluated headache
-patients (Alonso-Blanco et al., 2011). Additionally, research in Cephalalgia confirms that manual inactivation of these specific cervical trigger points
-reduces retro-orbital pain intensity (Fernández-de-las-Peñas et al., 2007).
-How Paul Brown, CMT, Releases Retro-Orbital Pressure
-Standard eye drops and dark rooms will not fix a shortened muscle in your neck that is projecting pain into your orbit. At The Firelight Studio, my clinical strategy pinpoints the exact fascial channels driving this referred pain:
 
-* **Targeted SCM Decompression**: Applying precise, gentle pincer palpation and sustained fascial stretching along both heads of the SCM to clear orbital trigger points without irritating delicate anterior neck structures.
-* **Deep Suboccipital and Splenius Unwinding**: Releasing the skull base through [unloading the upper cervical arch](/conditions/headaches/unloading-the-upper-arch/) to restore rotation and uncompress nerve roots referring pain to the eye.
-* **Facial, Scalp, and Sphenoid Fascial Mobilization**: Gently releasing the fascial structures surrounding the zygomatic arch, galea aponeurotica, and temporal fossa with dedicated [cranial and scalp massage protocols](/writings/scalp-massage-yes/) to relieve local tension around the orbital margins.
+1. Musculus Sternocleidomastoideus (SCM - Sternal Head): The sternal division of the SCM is famous in clinical bodywork for its ability to
+   project intense, deep pain directly into the orbital socket, above the eyebrow ridge, and across the maxilla (cheekbone).
+2. Musculus Splenius Cervicis (Splenius Cervicis): Located deep in the upper back and side of the neck. Trigger points in its upper fibers
+   project pain directly through the center of the head, bursting behind the eyeball.
+3. Musculus Temporalis (Temporalis): The anterior (front) fibers of this chewing muscle refer pain downward and forward into the orbital rim
+   and upper teeth.
+4. Musculi Suboccipitales (Suboccipital Group): Shortened suboccipitals compress the nervus occipitalis major, causing pain that loops up
+   over the cranium to anchor behind the eye.
+   Clinical Research Supporting Soft-Tissue Treatment
+   Medical research validates the link between pericranial myofascial trigger points and orbital pain. A study published in Pain demonstrated that active
+   trigger points in the SCM and suboccipital muscles reproduce referred pain in the eye and forehead regions in over 70% of evaluated headache
+   patients (Alonso-Blanco et al., 2011). Additionally, research in Cephalalgia confirms that manual inactivation of these specific cervical trigger points
+   reduces retro-orbital pain intensity (Fernández-de-las-Peñas et al., 2007).
+   How Paul Brown, CMT, Releases Retro-Orbital Pressure
+   Standard eye drops and dark rooms will not fix a shortened muscle in your neck that is projecting pain into your orbit. At The Firelight Studio, my clinical strategy pinpoints the exact fascial channels driving this referred pain:
+
+- **Targeted SCM Decompression**: Applying precise, gentle pincer palpation and sustained fascial stretching along both heads of the SCM to clear orbital trigger points without irritating delicate anterior neck structures.
+- **Deep Suboccipital and Splenius Unwinding**: Releasing the skull base through [unloading the upper cervical arch](/conditions/headaches/unloading-the-upper-arch/) to restore rotation and uncompress nerve roots referring pain to the eye.
+- **Facial, Scalp, and Sphenoid Fascial Mobilization**: Gently releasing the fascial structures surrounding the zygomatic arch, galea aponeurotica, and temporal fossa with dedicated [cranial and scalp massage protocols](/writings/scalp-massage-yes/) to relieve local tension around the orbital margins.
 
 If you are experiencing persistent eye pain despite clear eye exams, our Sacramento studio can help you find structural relief. For broader cervical and craniosacral insights, explore our specialized guide on [pain at the base of the skull and neck](/conditions/shoulder-and-neck-pain/pain-at-base-of-skull-and-neck/) or experience targeted [Zero Point Myofascial Relief](/services/pain-relief/).
 

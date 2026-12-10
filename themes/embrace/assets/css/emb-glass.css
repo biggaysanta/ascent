@@ -12,78 +12,79 @@
    ========================================================================== */
 
 @utility glass-panel-primary {
-  @apply bg-primary/15 border border-primary/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-primary/20 border border-primary/80 backdrop-blur-sm elevation-2 transition-all duration-300;
   &:active {
     @apply bg-primary/5 elevation-1;
   }
 }
 
 @utility glass-panel-primary-fill {
-  @apply bg-primary-fill/15 border border-primary-fill/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-primary-fill/20 border border-primary-fill/80 backdrop-blur-sm elevation-2 transition-all duration-300;
   &:active {
     @apply bg-primary-fill/5 elevation-1;
   }
 }
 
 @utility glass-panel-primary-text {
-  @apply bg-primary-text/15 border border-primary-text/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-primary-text/20 border border-primary-text/80 backdrop-blur-sm elevation-2 transition-all duration-300;
 }
 
 @utility glass-panel-secondary {
-  @apply bg-secondary/15 border border-secondary/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-secondary/20 border border-secondary/80 backdrop-blur-sm elevation-2 transition-all duration-300;
   &:active {
     @apply bg-secondary/5 elevation-1;
   }
 }
 
 @utility glass-panel-secondary-fill {
-  @apply bg-secondary-fill/15 border border-secondary-fill/20 backdrop-blur-sm; &:active {
+  @apply bg-secondary-fill/20 border border-secondary-fill/80 backdrop-blur-sm;
+  &:active {
     @apply bg-secondary-fill/5 elevation-1;
   }
 }
 
 @utility glass-panel-secondary-text {
-  @apply bg-secondary-text/15 border border-secondary-text/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-secondary-text/20 border border-secondary-text/80 backdrop-blur-sm elevation-2 transition-all duration-300;
 }
 
 @utility glass-panel-tertiary {
-  @apply bg-tertiary/15 border border-tertiary/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-tertiary/20 border border-tertiary/80 backdrop-blur-sm elevation-2 transition-all duration-300;
   &:active {
     @apply bg-tertiary/5 elevation-1;
   }
 }
 
 @utility glass-panel-tertiary-fill {
-  @apply bg-tertiary-fill/15 border border-tertiary-fill/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-tertiary-fill/20 border border-tertiary-fill/80 backdrop-blur-sm elevation-2 transition-all duration-300;
   &:active {
     @apply bg-tertiary-fill/5 elevation-1;
   }
 }
 
 @utility glass-panel-tertiary-text {
-  @apply bg-tertiary-text/15 border border-tertiary-text/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-tertiary-text/20 border border-tertiary-text/80 backdrop-blur-sm elevation-2 transition-all duration-300;
 }
 
 @utility glass-panel-card {
-  @apply bg-card/15 border border-border/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-card/20 border border-border/80 backdrop-blur-sm elevation-2 transition-all duration-300;
   &:active {
     @apply bg-card/5 elevation-1;
   }
 }
 
 @utility glass-panel-card-alt {
-  @apply bg-card-alt/15 border border-subtle-border/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-card-alt/20 border border-subtle-border/80 backdrop-blur-sm elevation-2 transition-all duration-300;
   &:active {
     @apply bg-card-alt/5 elevation-1;
   }
 }
 
 @utility glass-panel-elevated {
-  @apply bg-elevated/15 border border-border/20 backdrop-blur-sm elevation-3 transition-all duration-300;
+  @apply bg-elevated/20 border border-border/80 backdrop-blur-sm elevation-3 transition-all duration-300;
 }
 
 @utility glass-panel-background {
-  @apply bg-background/15 border border-border/20 backdrop-blur-sm elevation-2 transition-all duration-300;
+  @apply bg-background/20 border border-border/80 backdrop-blur-sm elevation-2 transition-all duration-300;
 }
 
 /* ==========================================================================
@@ -91,9 +92,9 @@
    ========================================================================== */
 
 @utility glass-button-primary {
-  @apply px-2.5 py-1 text-xs font-medium bg-primary/15 border border-primary/20 backdrop-blur-sm elevation-2 transition-all duration-200 cursor-pointer;
+  @apply px-2.5 py-1 text-xs font-medium text-on-primary bg-primary/20 border border-primary/80 backdrop-blur-sm elevation-2 transition-all duration-200 cursor-pointer;
   &:hover {
-    @apply bg-primary/20 border-primary/30 elevation-3;
+    @apply bg-primary/80 text-onyx border-primary/30 elevation-3;
   }
   &:active {
     @apply bg-primary/5 elevation-1 scale-95;
@@ -101,9 +102,9 @@
 }
 
 @utility glass-button-secondary {
-  @apply px-2.5 py-1 text-xs font-medium bg-secondary/15 border border-secondary/20 backdrop-blur-sm elevation-2 transition-all duration-200 cursor-pointer;
+  @apply px-2.5 py-1 text-xs font-medium bg-secondary/20 border border-secondary/80 backdrop-blur-sm elevation-2 transition-all duration-200 cursor-pointer;
   &:hover {
-    @apply bg-secondary/20 border-secondary/30 elevation-3;
+    @apply bg-secondary/80 border-secondary/30 elevation-3;
   }
   &:active {
     @apply bg-secondary/5 elevation-1 scale-95;
@@ -111,9 +112,9 @@
 }
 
 @utility glass-button-tertiary {
-  @apply px-2.5 py-1 text-xs font-medium bg-tertiary/15 border border-tertiary/20 backdrop-blur-sm elevation-2 transition-all duration-200 cursor-pointer;
+  @apply px-2.5 py-1 text-xs font-medium bg-tertiary/20 border border-tertiary/80 backdrop-blur-sm elevation-2 transition-all duration-200 cursor-pointer;
   &:hover {
-    @apply bg-tertiary/20 border-tertiary/30 elevation-3;
+    @apply bg-tertiary/80 border-tertiary/30 elevation-3;
   }
   &:active {
     @apply bg-tertiary/5 elevation-1 scale-95;
@@ -137,8 +138,12 @@
   color: transparent;
   -webkit-text-stroke: 1px color-mix(in oklch, var(--color-primary) 25%, white 15%);
   paint-order: stroke fill;
-  filter: drop-shadow(0 4px 6px color-mix(in oklch, var(--color-shadow, var(--color-primary)) 25%, transparent))
-          drop-shadow(0 1px 2px color-mix(in oklch, var(--color-shadow, var(--color-primary)) 15%, transparent));
+  filter: drop-shadow(
+      0 4px 6px color-mix(in oklch, var(--color-shadow, var(--color-primary)) 25%, transparent)
+    )
+    drop-shadow(
+      0 1px 2px color-mix(in oklch, var(--color-shadow, var(--color-primary)) 15%, transparent)
+    );
   transition: all 0.3s ease;
 }
 
@@ -155,8 +160,12 @@
   color: transparent;
   -webkit-text-stroke: 1px color-mix(in oklch, var(--color-primary-text) 25%, white 15%);
   paint-order: stroke fill;
-  filter: drop-shadow(0 4px 6px color-mix(in oklch, var(--color-shadow, var(--color-primary-text)) 25%, transparent))
-          drop-shadow(0 1px 2px color-mix(in oklch, var(--color-shadow, var(--color-primary-text)) 15%, transparent));
+  filter: drop-shadow(
+      0 4px 6px color-mix(in oklch, var(--color-shadow, var(--color-primary-text)) 25%, transparent)
+    )
+    drop-shadow(
+      0 1px 2px color-mix(in oklch, var(--color-shadow, var(--color-primary-text)) 15%, transparent)
+    );
   transition: all 0.3s ease;
 }
 
@@ -173,12 +182,14 @@
   color: transparent;
   -webkit-text-stroke: 1px color-mix(in oklch, var(--color-secondary) 25%, white 15%);
   paint-order: stroke fill;
-  filter: drop-shadow(0 4px 6px color-mix(in oklch, var(--color-shadow, var(--color-secondary)) 25%, transparent))
-          drop-shadow(0 1px 2px color-mix(in oklch, var(--color-shadow, var(--color-secondary)) 15%, transparent));
+  filter: drop-shadow(
+      0 4px 6px color-mix(in oklch, var(--color-shadow, var(--color-secondary)) 25%, transparent)
+    )
+    drop-shadow(
+      0 1px 2px color-mix(in oklch, var(--color-shadow, var(--color-secondary)) 15%, transparent)
+    );
   transition: all 0.3s ease;
-
-  }
-
+}
 
 /* Glass Typography: Secondary Text */
 @utility glass-text-secondary-text {
@@ -193,10 +204,15 @@
   color: transparent;
   -webkit-text-stroke: 1px color-mix(in oklch, var(--color-secondary-text) 25%, white 15%);
   paint-order: stroke fill;
-  filter: drop-shadow(0 4px 6px color-mix(in oklch, var(--color-shadow, var(--color-secondary-text)) 25%, transparent))
-          drop-shadow(0 1px 2px color-mix(in oklch, var(--color-shadow, var(--color-secondary-text)) 15%, transparent));
+  filter: drop-shadow(
+      0 4px 6px
+        color-mix(in oklch, var(--color-shadow, var(--color-secondary-text)) 25%, transparent)
+    )
+    drop-shadow(
+      0 1px 2px
+        color-mix(in oklch, var(--color-shadow, var(--color-secondary-text)) 15%, transparent)
+    );
   transition: all 0.3s ease;
-
 }
 
 /* Glass Typography: Tertiary */
@@ -212,8 +228,12 @@
   color: transparent;
   -webkit-text-stroke: 1px color-mix(in oklch, var(--color-tertiary) 25%, white 15%);
   paint-order: stroke fill;
-  filter: drop-shadow(0 4px 6px color-mix(in oklch, var(--color-shadow, var(--color-tertiary)) 25%, transparent))
-          drop-shadow(0 1px 2px color-mix(in oklch, var(--color-shadow, var(--color-tertiary)) 15%, transparent));
+  filter: drop-shadow(
+      0 4px 6px color-mix(in oklch, var(--color-shadow, var(--color-tertiary)) 25%, transparent)
+    )
+    drop-shadow(
+      0 1px 2px color-mix(in oklch, var(--color-shadow, var(--color-tertiary)) 15%, transparent)
+    );
   transition: all 0.3s ease;
 }
 
@@ -230,8 +250,14 @@
   color: transparent;
   -webkit-text-stroke: 1px color-mix(in oklch, var(--color-tertiary-text) 25%, white 15%);
   paint-order: stroke fill;
-  filter: drop-shadow(0 4px 6px color-mix(in oklch, var(--color-shadow, var(--color-tertiary-text)) 25%, transparent))
-          drop-shadow(0 1px 2px color-mix(in oklch, var(--color-shadow, var(--color-tertiary-text)) 15%, transparent));
+  filter: drop-shadow(
+      0 4px 6px
+        color-mix(in oklch, var(--color-shadow, var(--color-tertiary-text)) 25%, transparent)
+    )
+    drop-shadow(
+      0 1px 2px
+        color-mix(in oklch, var(--color-shadow, var(--color-tertiary-text)) 15%, transparent)
+    );
   transition: all 0.3s ease;
 }
 

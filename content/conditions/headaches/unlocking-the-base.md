@@ -5,22 +5,23 @@ draft: false
 slug: "suboccipital-release-headache-prevention"
 description: "Master the anatomy of the suboccipital triangle. Learn how suboccipital release decompresses nerve structures and prevents headaches."
 categories:
-- "Clinical Insights"
-- "Advanced Bodywork"
+  - "Clinical Insights"
+  - "Advanced Bodywork"
 tags:
-- "suboccipital release"
-- "myofascial release"
-- "occipital neuralgia"
-- "cervical spine"
-- "headache relief"
+  - "suboccipital release"
+  - "myofascial release"
+  - "occipital neuralgia"
+  - "cervical spine"
+  - "headache relief"
 author: "Paul Brown, CMT"
 cta-booking-url: "[PLACEHOLDER_BOOKING_URL]"
 cta-egift-url: "[PLACEHOLDER_EGIFT_URL]"
 business-address: "[PLACEHOLDER_BUSINESS_ADDRESS]"
 related-posts:
-- "tension-headache-causes-myofascial-relief"
-- "headache-pressure-points-acupressure-myofascial"
+  - "tension-headache-causes-myofascial-relief"
+  - "headache-pressure-points-acupressure-myofascial"
 ---
+
 Unlocking the Base: Suboccipital Release for Headache Prevention
 Nestled deep at the junction where your spine meets your skull sits one of the most mechanically complex and neurologically dense structures in the
 human body: the suboccipital region. Though small in size, these muscle groups exert immense control over head posture, eye tracking, and cranial
@@ -30,26 +31,28 @@ Suboccipital release is a specialized, highly effective manual technique designe
 prevention against tension, cervicogenic, and occipital headaches.
 Anatomy of the Suboccipital Triangle
 The suboccipital group consists of four paired muscles located beneath the musculus trapezius and musculus splenius capitis:
+
 1. Musculus Rectus Capitis Posterior Major: Extends from the spinous process of the axis vertebra ( C
-2
-) to the inferior nuchal line of the
-occipital bone.
+   2
+   ) to the inferior nuchal line of the
+   occipital bone.
 2. Musculus Rectus Capitis Posterior Minor: Connects the posterior tubercle of the atlas vertebra ( C
-1
-) directly to the base of the skull.
+   1
+   ) directly to the base of the skull.
 3. Musculus Obliquus Capitis Superior: Runs from the transverse process of C
-1
-to the occipital bone.
+   1
+   to the occipital bone.
 4. Musculus Obliquus Capitis Inferior: Spans from the spinous process of C
-2 C
-to the transverse process of .
-1
-Together, three of these muscles form the suboccipital triangle. Traversing directly through or across this anatomic space are critical structures: the
-greater occipital nerve (nervus occipitalis major) and the vertebral artery (arteria vertebralis).
-When suboccipital muscles contract chronically, they pinch the greater occipital nerve, creating shooting, burning pain over the crown of the head
-(occipital neuralgia). Simultaneously, they restrict arterial blood flow entering the cranium and venous blood draining through the jugular veins.
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="auto" role="img" aria-label
+   2 C
+   to the transverse process of .
+   1
+   Together, three of these muscles form the suboccipital triangle. Traversing directly through or across this anatomic space are critical structures: the
+   greater occipital nerve (nervus occipitalis major) and the vertebral artery (arteria vertebralis).
+   When suboccipital muscles contract chronically, they pinch the greater occipital nerve, creating shooting, burning pain over the crown of the head
+   (occipital neuralgia). Simultaneously, they restrict arterial blood flow entering the cranium and venous blood draining through the jugular veins.
+   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="auto" role="img" aria-label
 <defs>
+
 <linearGradient id="bg-grad6" x1="0%" y1="0%" x2="100%" y2="100%">
 <stop offset="0%" stop-color="#f8fafc" />
 <stop offset="100%" stop-color="#e2e8f0" />

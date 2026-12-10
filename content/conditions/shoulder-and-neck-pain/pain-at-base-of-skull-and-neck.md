@@ -13,7 +13,7 @@ aliases:
 
 ## The Suboccipital Triangle and Cranio-Cervical Dynamics
 
-Pain concentrated at the base of the skull, transitioning into the upper cervical spine, represents a specific structural dysfunction localized around the occiput, atlas (C1), and axis (C2). This anatomical junction is controlled by the suboccipital muscle group: the rectus capitis posterior major, rectus capitis posterior minor, obliquus capitis superior, and obliquus capitis inferior. 
+Pain concentrated at the base of the skull, transitioning into the upper cervical spine, represents a specific structural dysfunction localized around the occiput, atlas (C1), and axis (C2). This anatomical junction is controlled by the suboccipital muscle group: the rectus capitis posterior major, rectus capitis posterior minor, obliquus capitis superior, and obliquus capitis inferior.
 
 These deep, highly specialized muscles possess an extraordinarily high density of muscle spindles, which feed positional data directly to the central nervous system to coordinate visual and vestibular tracking. When an individual adopts a chronic forward-head posture—common during long shifts driving on Sacramento highways or staring at non-ergonomic screens—the suboccipital muscles are forced into a state of chronic eccentric hypertonicity. They must contract continuously to prevent the skull from rolling forward off the cervical spine, leading to significant structural distress and localized tissue ischemia.
 
@@ -28,7 +28,7 @@ When the suboccipital triangle becomes hypertonic and locked, the Greater Occipi
 Muscular trigger points within the suboccipital group refer pain in a classic 'ghost headache' pattern:
 
 ```
-[Suboccipital Hypertonicity] 
+[Suboccipital Hypertonicity]
        │
        ├─► Direct Occipital Compression ──► Pain at Base of Skull
        │
@@ -42,7 +42,9 @@ This structural ache is distinct from broader upper-back conditions. However, ch
 Alleviating pain at the base of the skull requires precise anatomical decompression rather than global, aggressive traction.
 
 ### Suboccipital Decompression (Occipital Pivot Protocol)
+
 To safely release this zone at home: Utilize two tennis balls taped securely together. Lie flat on your back on a firm surface, positioning the dual balls directly underneath the bony ridge at the base of your skull (the superior nuchal line). Allow the weight of your head to sink completely into the balls. Do not rock or roll; simply maintain static pressure for 3 to 5 minutes while practicing slow, diaphragmatic breathing. This triggers an autogenic inhibition reflex, forcing the hypertonic muscles to release.
 
-### Paul Brown, CMT - The Sacramento Massage Therapist 
-Fortunately For chronic cases that fail to resolve with self-care,  you've got me!  Myu practice  rofessional tervention is highly recommended. Throughout ssage therapists and neuromuscular specialists utilize precise manual thumb pressure to perform cross-fiber friction and ischemic compression directly within the suboccipital triangle. This specific, localized bodywork unloads the compressed greater occipital nerve and restores proper sliding mechanics between the C1 and C2 vertebrae. To understand the global postural stresses that drive this localized skull pain, read our definitive guide on [text neck symptoms](/text-neck-symptoms).
+### Paul Brown, CMT - The Sacramento Massage Therapist
+
+Fortunately For chronic cases that fail to resolve with self-care, you've got me! Myu practice rofessional tervention is highly recommended. Throughout ssage therapists and neuromuscular specialists utilize precise manual thumb pressure to perform cross-fiber friction and ischemic compression directly within the suboccipital triangle. This specific, localized bodywork unloads the compressed greater occipital nerve and restores proper sliding mechanics between the C1 and C2 vertebrae. To understand the global postural stresses that drive this localized skull pain, read our definitive guide on [text neck symptoms](/text-neck-symptoms).

@@ -56,4 +56,3 @@ A skilled therapist will detect the sometimes very faint signal from the tissue 
 **_Zero Point AMFR_** makes work more efficient, collaborative, pain free, and long lasting. For a deeper look at the biomechanical science behind this technique, explore our article on [what you need to know about Zero Point Advanced Myofascial Release](/writings/what-you-need-to-kinow-zero-point-advanced-myofascial-release/).
 
 Paul Brown, CMT, is proud to offer this unique take on MFR, and invites you to experience its gentle power first hand.
-

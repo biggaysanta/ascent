@@ -1,9 +1,9 @@
 ---
 title: "Recover from Rotator Cuff injury"
 date: "2023-05-27"
-categories: 
+categories:
   - "anatomy"
-tags: 
+tags:
   - "deep-tissue-massage"
   - "injuries"
   - "massage"

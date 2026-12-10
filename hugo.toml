@@ -135,7 +135,6 @@ weight = 90
 icon = 'map'
 class = 'glass-button-primary'
 
-
 [[menu.main]]
 name = 'Home'
 url = '/'
@@ -239,7 +238,6 @@ icon = 'question_answer'
 class = 'hover:cs-anim-wiggle'
 
 [[menu.main]]
-
 name = 'Advanced Table'
 url = '/about/advanced-table'
 parent = 'about'

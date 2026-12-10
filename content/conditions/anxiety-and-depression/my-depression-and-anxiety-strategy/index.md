@@ -1,9 +1,9 @@
 ---
 title: "My Depression and Anxiety Strategy"
 date: "2024-05-06"
-categories: 
+categories:
   - "self-care"
-tags: 
+tags:
   - "anxiety"
   - "depression"
   - "mental-health"
@@ -47,13 +47,13 @@ Ask ' yourself -**what is the emotion signaling**-? Is this an issue in the pres
 Now that you know what the feeling is signaling, you decide how to respond. We have a couple of possible r,esponses we could make: .
 
 - We can decide to listen to the emotion and take an action -
-    - call a friend,
-    
-    - take a walk,
-    
-    - go to the gym,
-    
-    - whatever you need to do to satisfy the emotional need;
+  - call a friend,
+
+  - take a walk,
+
+  - go to the gym,
+
+  - whatever you need to do to satisfy the emotional need;
 
 - Perform an avoidance behavior, sometimes we need to be alone, and this is a valid response;
 
@@ -76,13 +76,12 @@ Our brain needs sleep to assimilate the activities of the day, reindex, and rese
 - **Take your meds**
 
 - **Cultivate a Sense of Awe** **\-** the feeling of awe: moments when we are confronted with the vastness of the world, and our smallness in it, brings many healthy responses: increases social connections, reduces depression and anxiety, calms the body and mind, brings more peacefulness. Examples of seeking awe include
-    - **Looking at the sky** - this is one of the best means of cultivating awe. Looking up instead of down has beneficial emotional effects.
-    
-    - **Look at the routine things you normally ignore** - your neighbor’s beautiful garden; bees gathering pollen; a father and child playing catch. All of these things demonstrate the beauty and complexity and therefore largeness of the world. 
+  - **Looking at the sky** - this is one of the best means of cultivating awe. Looking up instead of down has beneficial emotional effects.
+
+  - **Look at the routine things you normally ignore** - your neighbor’s beautiful garden; bees gathering pollen; a father and child playing catch. All of these things demonstrate the beauty and complexity and therefore largeness of the world. 
 
 - **Stay in the present moment** - this is the most powerful thing you can do to overcome your feelings of depression, anxiety, loneliness. Being present will engender the kinds of habits 
 
 These are some of the things I do. It’s a lifelong effort and practice, and I don’t always succeed, but the more I try, the better get at them. 
 
 You can do it, thou art enough.
-

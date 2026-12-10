@@ -2,12 +2,15 @@
 title = "Research: Massage Boosts Immune System and Reduces Stress"
 date = 2024-07-31
 categories = "research"
-tags = ["research","arden-arcade-sacramento-massage", "immune-system", "science", "swedish-massage"]
-coverImage = "AdobeStock_258323847-scaled.jpeg"
-aliases = [
-  "/blog/massage-boosts-immunity/"
+tags = [
+  "research",
+  "arden-arcade-sacramento-massage",
+  "immune-system",
+  "science",
+  "swedish-massage",
 ]
-
+coverImage = "AdobeStock_258323847-scaled.jpeg"
+aliases = ["/blog/massage-boosts-immunity/"]
 +++
 
 ## Does massage boost the immune system?
@@ -42,7 +45,7 @@ The massage industry desperately needs more good quality research in the field o
 
 Still, the results of the study to tend to confirm other similar studies in the field, and can recommend massage as a healthy part of one's self-care.  
 
-**_Make frequent immunity boosting massage therapy an important part of your health regime. Sign up for my [Secret Handshake Club](https://paulbrown.net/secret-handshake-club/) discount massage program and save 20% on your massage!-**
+**\_Make frequent immunity boosting massage therapy an important part of your health regime. Sign up for my [Secret Handshake Club](https://paulbrown.net/secret-handshake-club/) discount massage program and save 20% on your massage!-**
 
 ## Immune System Boost? Book Today!
 

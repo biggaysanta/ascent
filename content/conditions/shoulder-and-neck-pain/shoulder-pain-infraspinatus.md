@@ -13,9 +13,7 @@ tags:
 slug: shoulder-pain-part-1-infraspinatus
 ---
 
-
-
-## The Wizard of Pain - the Mighty Infraspinatus  
+## The Wizard of Pain - the Mighty Infraspinatus
 
 “it feels like a deep ache in my shoulder joint.”
 

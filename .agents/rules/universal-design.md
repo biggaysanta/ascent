@@ -2,7 +2,7 @@
 trigger: always_on
 ---
 
----
+***
 
 title: Universal Design
 
@@ -18,11 +18,13 @@ title: Universal Design
 - Tone: [80 percent technical, 15 percent casual, 5 percent sassy]
 
 ## Target Audience
+
 - Primary: [sacramentans and surrounding cities, "35-65"]
 - Pain point: [they are solving back pain, neck pain, carpal tunnel, deep stress, body pain in general]
 - Decision drivers: [features, what's in it for them, pain relief, availability, trust, price is not a concern]
 
 ## Visual Direction
+
 - Style: [minimal sophisticated elegance, but a colorful restrained palette]
 - Color mood: [neutral most, but vibrant where important]
 - Primary color: There are twelve fully formed themes, each with its own primary color, and a palette of supporting colors.
@@ -52,10 +54,10 @@ title: Universal Design
 
 ## some design constraints
 
-= glassmorphism: 
+= glassmorphism:
 opacity presets:
-bg-*/10
-border-*/20
+bg-_/10
+border-_/20
 if appropriate, hover: add 10 to opacity value
 for active a: subtract 5 from normal opacity
 backdrop-blur-sm
@@ -63,6 +65,5 @@ all buttons have a base elevation of 2, hover elevation of 3, active elevation o
 focus-visible ring outline-offset-3 offset-tertiary/20 hover adds 10
 
 bg-gradients, linear to bottom, secondary/30 to primary/30
-
 
 - default theme: the default theme is ALWAYS "theme-auntie-em" NOT "theme-neutral"

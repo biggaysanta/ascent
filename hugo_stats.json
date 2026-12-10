@@ -1,6 +1,7 @@
 {
   "htmlElements": {
     "tags": [
+      "=",
       "a",
       "article",
       "aside",
@@ -57,6 +58,7 @@
       "table",
       "tbody",
       "td",
+      "text",
       "th",
       "thead",
       "time",
@@ -594,7 +596,7 @@
       "im-paul-brown-and-i-set-people-free",
       "immediate-first-line-intervention-protocol",
       "immune-system-boost-book-today",
-      "in-a-nutshell-fascia-holds-us-together-myofascial-release-therapy-can-help-you-you-don",
+      "in-a-nutshell-fascia-holds-us-together-myofascial-release-therapy-can-help-you-you-dont-have-to-hurt",
       "insurance--hsa--fsa-accounts",
       "introduction-the-unsung-anchor-of-the-upper-extremity",
       "is-myofascial-therapy-safe",

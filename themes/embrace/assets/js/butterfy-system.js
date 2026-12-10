@@ -1,7 +1,6 @@
-
-document.addEventListener('alpine:init', () => {
-  Alpine.data('butterflySystem', () => ({
-    mode: 'sleep', // States: sleep -> wander -> seek -> landed
+document.addEventListener("alpine:init", () => {
+  Alpine.data("butterflySystem", () => ({
+    mode: "sleep", // States: sleep -> wander -> seek -> landed
     landed: false,
     hasTriggered: false,
 
@@ -13,9 +12,9 @@ document.addEventListener('alpine:init', () => {
     time: 0,
 
     init() {
-      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       if (prefersReducedMotion) {
-        this.mode = 'landed';
+        this.mode = "landed";
         this.landed = true;
         return;
       }
@@ -25,39 +24,42 @@ document.addEventListener('alpine:init', () => {
       this.y = window.innerHeight + 100;
 
       // Use IntersectionObserver to trigger animation when button enters viewport
-      const observer = new IntersectionObserver((entries) => {
-        if (entries[0].isIntersecting && !this.hasTriggered) {
-          this.hasTriggered = true;
-          this.mode = 'wander';
-          
-          setTimeout(() => {
-            this.mode = 'seek';
-          }, 3000);
-          
-          requestAnimationFrame(() => this.loop());
-        }
-      }, { threshold: 0.1 });
+      const observer = new IntersectionObserver(
+        (entries) => {
+          if (entries[0].isIntersecting && !this.hasTriggered) {
+            this.hasTriggered = true;
+            this.mode = "wander";
 
-      const ctaBtn = document.getElementById('ctaTarget');
+            setTimeout(() => {
+              this.mode = "seek";
+            }, 3000);
+
+            requestAnimationFrame(() => this.loop());
+          }
+        },
+        { threshold: 0.1 },
+      );
+
+      const ctaBtn = document.getElementById("ctaTarget");
       if (ctaBtn) {
         observer.observe(ctaBtn);
       }
     },
 
     loop() {
-      if (this.mode === 'wander') {
+      if (this.mode === "wander") {
         this.time += 0.05;
         // Organic erratic math (overlapping sine waves)
-        this.x += (Math.cos(this.time) * 3) + 2; // Bias to move right
+        this.x += Math.cos(this.time) * 3 + 2; // Bias to move right
         this.y += Math.sin(this.time * 1.5) * 5;
 
         // Tilt the body slightly in flight
         this.angle = Math.sin(this.time) * 30;
-      } else if (this.mode === 'seek') {
+      } else if (this.mode === "seek") {
         this.time += 0.1;
 
         // 1. Find the CTA button's location
-        const ctaBtn = document.getElementById('ctaTarget');
+        const ctaBtn = document.getElementById("ctaTarget");
         if (!ctaBtn) return;
         const rect = ctaBtn.getBoundingClientRect();
 
@@ -77,7 +79,7 @@ document.addEventListener('alpine:init', () => {
         // 3. Check distance. If close enough, snap to Landed state.
         const dist = Math.hypot(targetX - this.x, targetY - this.y);
         if (dist < 5) {
-          this.mode = 'landed';
+          this.mode = "landed";
           this.landed = true;
           this.angle = -15; // Settle at a slight angle
           this.zAngle = 60; // THE Z-AXIS ROTATION: Tilt away from the screen
@@ -88,6 +90,6 @@ document.addEventListener('alpine:init', () => {
       if (!this.landed) {
         requestAnimationFrame(() => this.loop());
       }
-    }
+    },
   }));
 });

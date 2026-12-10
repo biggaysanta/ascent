@@ -1,11 +1,11 @@
 ---
 title: "Self-myofascial Release: Helpful or a Waste of Time?"
 date: "2023-10-30"
-categories: 
+categories:
   - "massage"
   - "research"
   - "science"
-tags: 
+tags:
   - "myofascial-release"
 coverImage: "pexels-photo-4587694.jpeg"
 aliases:
@@ -24,7 +24,7 @@ You hear the term “self-myofascial release” a lot these days, but what is it
 Self-myofascial release, or SMR, are the collection of techniques that involve the use of a firm density foam roller or massage roller device to purportedly effect change in the tension of the [fascia](https://paulbrown.net/myofascial-release/), the body wide system o-f connective tissues that hold the body together.
 
 > Without fascia we’d be bag of skin filled with flesh with a bunch of bones sticking out in random directions!
-> 
+>
 > \- [Paul Brown, CMT](https://paulbrown.net/paul-brown-cmt-2/)
 
 So SMR is another way of saying foam rolling, but what does it purport to do?
@@ -40,4 +40,3 @@ According to a 2019 [meta-analysis of research on self-myofascial release](https
 Paul Brown, CMT (that’s me!) has the training, experience and know-how to accomplish your pain and performance goals.
 
 Book Your Myofascial Release Session Today
-

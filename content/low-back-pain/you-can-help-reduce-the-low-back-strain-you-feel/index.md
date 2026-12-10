@@ -1,8 +1,8 @@
 ---
 date: "2016-07-26"
-categories: 
+categories:
   - "massage"
-tags: 
+tags:
   - "cfib"
   - "massage"
   - "pelvic-thrust"
@@ -14,4 +14,3 @@ tags:
 You can help reduce the low back strain you feel when you drive long distances while you drive! Check out this latest edition of the Care and Feeding of Your Inner Bear, Episode 13 - Driving Exercise!
 
 (Source: [https://www.youtube.com/](https://www.youtube.com/))
-

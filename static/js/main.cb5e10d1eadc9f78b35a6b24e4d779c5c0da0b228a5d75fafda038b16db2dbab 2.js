@@ -1,1 +1,3 @@
-(()=>{console.log("Ascent site initialized");})();
+(() => {
+  console.log("Ascent site initialized");
+})();

@@ -1,17 +1,15 @@
 <div class="min-w-xs max-w-6xl mx-auto px-4">
-  <div
-    class="relative flex flex-col items-center justify-center py-6 border-b border-secondary/20"
-  >
-    <div class="relative inline-flex flex-col items-center justify-center py-4 px-8 rounded-2xl bg-[url('/svg/logo.svg')] bg-left bg-no-repeat bg-contain isolate leading-5 text-center">
+  <div class="relative flex flex-col items-center justify-center py-6 border-b border-secondary/20">
+    <div
+      class="relative inline-flex flex-col items-center justify-center py-4 px-8 rounded-2xl bg-[url('/svg/logo.svg')] bg-left bg-no-repeat bg-contain isolate leading-5 text-center"
+    >
       <a href="/">
-        <h1 class="relative elevation-3 glass-text-primary">{{ site.Title }}</h1>
+        <h1 class="relative elevation-3 text-primary">{{ site.Title }}</h1>
       </a>
       <a href="/about" class="relative elevation-2">
         <p>{{ site.Params.subtitle }}</p>
       </a>
-      <p class="text-center text-tertiary elevation-2">
-        {{ site.Params.tagline }}
-      </p>
+      <p class="text-center text-tertiary elevation-2">{{ site.Params.tagline }}</p>
     </div>
     <button
       type="button"
@@ -29,12 +27,7 @@
         stroke-linecap="round"
       >
         <path x-show="!open" d="M3 6h18M3 12h18M3 18h18" />
-        <path
-          x-show="open"
-          d="M6 6l12 12M18 6L6 18"
-          style="display: none"
-          x-cloak
-        />
+        <path x-show="open" d="M6 6l12 12M18 6L6 18" style="display: none" x-cloak />
       </svg>
     </button>
   </div>
@@ -46,16 +39,8 @@
     {{ partial "menu.html" (dict "menuID" "main" "pageID" .) }}
   </nav>
 
-  <nav
-    id="main-nav-mobile"
-    x-show="open"
-    x-cloak
-    x-transition
-    class="md:hidden w-full pb-4"
-  >
-    <div
-      class="w-full rounded-xl glass-panel-secondary p-3"
-    >
+  <nav id="main-nav-mobile" x-show="open" x-cloak x-transition class="md:hidden w-full pb-4">
+    <div class="w-full rounded-xl glass-panel-secondary p-3">
       {{ partial "menu.html" (dict "menuID" "main" "pageID" .) }}
     </div>
   </nav>

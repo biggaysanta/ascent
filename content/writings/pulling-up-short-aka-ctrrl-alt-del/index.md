@@ -1,11 +1,11 @@
 ---
 title: "Pulled Up Short, aka Ctrl-Alt-Del"
 date: "2024-03-08"
-categories: 
+categories:
   - "announcement"
   - "news"
   - "self-care"
-tags: 
+tags:
   - "anxiety"
   - "customer-service"
   - "depression"
@@ -27,7 +27,7 @@ But it's funny what an inflection point like getting hit by a truck will do to c
 And decisions translate in to action:
 
 - I'm reinvesting in equipment and supplies and consumables and reviving previously used services and developing new ones
-    - Using select essential oils to make harmonious blends for use in my practice, and making the blends available for purchase.
+  - Using select essential oils to make harmonious blends for use in my practice, and making the blends available for purchase.
 
 - Doing more marketing and advertising to increase interest and client acquisition, being judicious and with specific goals to meet for increasing my numbers.
 
@@ -44,4 +44,3 @@ All these things are happening or in the pipeline, because I am a dedicating mys
 Thanks for reading,
 
 Paul
-

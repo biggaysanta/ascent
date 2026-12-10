@@ -12,7 +12,7 @@ You’ve been looking forward to your session for a while, and the [day is final
 
 ## Reasons and Goals
 
-This bit of massage prep will help you clarify your thoughts. Why did you book the session? Is it for relaxation, or maybe you have a [pain issue](/what-is-myofascial-therapy/) you’d like addressed, having trouble [sleeping](/scalp-massage-yes/), or something else? How would you like to feel afterwards? Bring those thoughts forward so you are ready to discuss them with your massage therapist.  
+This bit of massage prep will help you clarify your thoughts. Why did you book the session? Is it for relaxation, or maybe you have a [pain issue](/what-is-myofascial-therapy/) you’d like addressed, having trouble [sleeping](/scalp-massage-yes/), or something else? How would you like to feel afterwards? Bring those thoughts forward so you are ready to discuss them with your massage therapist.
 
 ## Sobriety: no alcohol, marijuana, or other intoxicants
 

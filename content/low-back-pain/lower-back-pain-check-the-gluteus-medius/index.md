@@ -1,9 +1,9 @@
 ---
 title: "Lower Back Pain? Check the Gluteus Medius"
 date: "2021-08-23"
-categories: 
+categories:
   - "anatomy"
-tags: 
+tags:
   - "anatomy"
   - "back-pain"
   - "deep-tissue-massage"
@@ -48,4 +48,3 @@ There are a number of good stretches that target the gluteus medius muscle:
 So, you can see that there are many ways you can do stretch the gluteus medius muscle.  But another effective method is my personal favorite: get a massage!  When a muscle has been loosened up from the mechanical action of professionally applied therapeutic massage, it will be much more able to stretch and be pain-free!
 
 [Book Your Massage](#)
-

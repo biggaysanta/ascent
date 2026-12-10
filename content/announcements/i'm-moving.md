@@ -8,9 +8,10 @@ tag: front
 open: true
 layout: collect-contact
 ---
+
 After 16 years in downtown Sacramento, I have a new location!
 
-So, I'm going to be out in Woodside in the 
+So, I'm going to be out in Woodside in the
 
 Cadillac Professional Building
 25 Cadillac Drive, Suite 214

@@ -38,7 +38,7 @@
   color-theme: "virtue-home"
   cta_url: "https://vagaro.com/firelightstudio/services/universal-miracle"
   icon: "home"
-  
+
 - id: "secret-handshake-club"
   name: "Secret Handshake Club"
   subtitle: "Monthly Discount Membership"
@@ -57,4 +57,4 @@
   price: "$199"
   color-theme: "midnight-blue"
   cta_url: "/couples-massage-workshop"
-  button-text: "Learn More..."     
+  button-text: "Learn More..."

@@ -2,10 +2,9 @@
 title: "Prenatal Massage"
 date: "2023-06-16"
 coverImage: "pexels-photo-3863214.jpeg"
-slug: '/prenatal-massage/'
+slug: "/prenatal-massage/"
 weight: 5
-summary: 'Pregnant People have very special needs for massage therapy.'
-
+summary: "Pregnant People have very special needs for massage therapy."
 ---
 
 ![happy young pregnant female caressing belly standing in room](images/pexels-photo-3863214.jpeg)
@@ -28,17 +27,16 @@ Each pregnancy is different, but there are some commonalities about areas pregna
 
 ## Prenatal Massage: it’s all about some “me time”
 
-You’ll going to feel so much better when you can be in a safe comfortable space in which to relax and just be you without the social niceties that go along with being pregnant. Once you are on the table, we can be totally silent or speak as much as you wish; I take my lead from you.  
+You’ll going to feel so much better when you can be in a safe comfortable space in which to relax and just be you without the social niceties that go along with being pregnant. Once you are on the table, we can be totally silent or speak as much as you wish; I take my lead from you.
 
 ### About Paul and Prenatal Massage
 
-I’ve been a trained prenatal massage therapist since 2007, and have worked with countless pregnant people over the years. You all are my absolute favorite clients! I derive great satisfaction in being able to help you be more comfortable while your fetus develops and grows inside you.  
+I’ve been a trained prenatal massage therapist since 2007, and have worked with countless pregnant people over the years. You all are my absolute favorite clients! I derive great satisfaction in being able to help you be more comfortable while your fetus develops and grows inside you.
 
 ## Safety
 
-Your safety is my number one priority. At risk pregnancies are required to provide written clearance from your medical provider before services will commence.  
+Your safety is my number one priority. At risk pregnancies are required to provide written clearance from your medical provider before services will commence.
 
-I want you to have the best experience possible while you are on my table.  
+I want you to have the best experience possible while you are on my table.
 
 ## [Book your prenatal massage today!](https://vagaro.com/firelightstudio/)
-

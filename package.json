@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "npx concurrently \"hugo server -D\" vite",
+    "dev": "bunx concurrently \"hugo server -D\" \"vp dev\" ",
     "build": "vp build",
     "preview": "vp preview",
     "format": "prettier --write .",

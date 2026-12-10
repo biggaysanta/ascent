@@ -1,9 +1,9 @@
 ---
 title: "Massage, Servicemembers  and Veterans"
 date: "2017-06-16"
-categories: 
+categories:
   - "massage"
-tags: 
+tags:
   - "massage"
   - "massage-and-veterans"
   - "ptsd"
@@ -24,4 +24,3 @@ Especially important is helping servicemembers to observe their bodies even duri
 In the end, as work progresses, seeing our warriors lay down their armor and be themselves, watching deeply held and guarded patterns of tension melt away, and the trust develop to allow for deeper levels of work and easier daily activities of living makes this work fulfilling and helps spread peace in the world.
 
 I love my work so much!
-

@@ -1,6 +1,6 @@
 ---
 title: Meet Paul Brown, CMT - Sacramento Massage Therapist
-author: 'Paul Brown'
+author: "Paul Brown"
 author_bio: "Paul Brown is a licensed massage therapist in Sacramento, California specializing in medical massage therapy, myofascial release, and sports massage."
 author_location: "Sacramento, CA"
 author_credentials: "CMT"
@@ -35,12 +35,12 @@ sections:
     badge: "The Heart"
     body: |
       Poppy is my beautiful Siberian Husky I found at Front Street Shelter back in January 2025.  She lured me in with her winsome sinuousness!  She really is my silver-eyed devil.  Poppy keeps me moving!
-
 ---
+
 Welcome, and thank you for your interest - I hope you'll decide to work with me.
 
-I've been practicing therapeutic massage and since 2003, after a 20 computer programming career.  I wanted to do something physical, but still be able to put my analytic, problem-solving skills to continued use.  Friends always said I had good hands, so it seems like a perfect fit.  And well, all these years later, it still is.
+I've been practicing therapeutic massage and since 2003, after a 20 computer programming career. I wanted to do something physical, but still be able to put my analytic, problem-solving skills to continued use. Friends always said I had good hands, so it seems like a perfect fit. And well, all these years later, it still is.
 
-I invite you to come and experience the difference between my work and other massage therapists.  You'll know it by the results.
+I invite you to come and experience the difference between my work and other massage therapists. You'll know it by the results.
 
 I love you all, and I bid you peace.

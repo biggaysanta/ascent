@@ -1,7 +1,7 @@
 ---
 title: "Neck and Low Back Pain? Try Massage: Study"
 date: "2021-10-29"
-categories: 
+categories:
   - "massage"
 ---
 
@@ -14,4 +14,3 @@ We need more quality studies on the effects of massage therapy on body pain.
 If you are suffering from low back or neck pain, massage therapy can be a significant helpful part of your treatment regimen!
 
 [Book Now!](https://noterro.com/calendars/bookOnlineStepOne/338d9ed6026f869f67d76258ca704ea9)
-

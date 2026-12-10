@@ -19,7 +19,7 @@ bookingurl: "https://www.vagaro.com/cl/mPGcfQrq3zISurH9~K4Em2MtkOp1AjrCpFunoT9BB
 
 ### Secret Handshake Club
 
-I do offer a ***monthly membership discount program*** I call the ***Secret Handshake Club***: it’s a recurring membership that provides three main benefits:
+I do offer a _**monthly membership discount program**_ I call the _**Secret Handshake Club**_: it’s a recurring membership that provides three main benefits:
 
 - “Free” massage:
   - One benefit massage per billing period. You use it before the next billing period starts.

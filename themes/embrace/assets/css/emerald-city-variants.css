@@ -36,7 +36,7 @@
 
   /* Semantic Error Colors */
   --color-error: oklch(50.86% 0.193 27.64);
-  --color-on-error: oklch(98.20% 0.009 26.02);
+  --color-on-error: oklch(98.2% 0.009 26.02);
   --color-error-fill: oklch(67.11% 0.214 27.69);
   --color-error-text: oklch(28.72% 0.117 27.53);
 
@@ -77,7 +77,7 @@
     --color-error: oklch(71.82% 0.176 27.57);
     --color-on-error: oklch(25.72% 0.105 27.65);
     --color-error-fill: oklch(47.21% 0.187 27.54);
-    --color-error-text: oklch(84.66% 0.084 26.20);
+    --color-error-text: oklch(84.66% 0.084 26.2);
   }
 }
 
@@ -115,7 +115,7 @@
 
   /* Semantic Error Colors */
   --color-error: oklch(50.86% 0.193 27.64);
-  --color-on-error: oklch(98.20% 0.009 26.02);
+  --color-on-error: oklch(98.2% 0.009 26.02);
   --color-error-fill: oklch(67.11% 0.214 27.69);
   --color-error-text: oklch(28.72% 0.117 27.53);
 
@@ -156,7 +156,7 @@
     --color-error: oklch(71.82% 0.176 27.57);
     --color-on-error: oklch(25.72% 0.105 27.65);
     --color-error-fill: oklch(47.21% 0.187 27.54);
-    --color-error-text: oklch(84.66% 0.084 26.20);
+    --color-error-text: oklch(84.66% 0.084 26.2);
   }
 }
 
@@ -194,7 +194,7 @@
 
   /* Semantic Error Colors */
   --color-error: oklch(50.86% 0.193 27.64);
-  --color-on-error: oklch(98.20% 0.009 26.02);
+  --color-on-error: oklch(98.2% 0.009 26.02);
   --color-error-fill: oklch(67.11% 0.214 27.69);
   --color-error-text: oklch(28.72% 0.117 27.53);
 
@@ -235,6 +235,6 @@
     --color-error: oklch(71.82% 0.176 27.57);
     --color-on-error: oklch(25.72% 0.105 27.65);
     --color-error-fill: oklch(47.21% 0.187 27.54);
-    --color-error-text: oklch(84.66% 0.084 26.20);
+    --color-error-text: oklch(84.66% 0.084 26.2);
   }
 }

@@ -23,7 +23,7 @@ aliases:
   - /tag/wheelchair-basketball/
 ---
 
-> Perform better, Recover *faster*, Feel _great_!
+> Perform better, Recover _faster_, Feel _great_!
 
 Winner's Circle Sports Massage combines [Swedish Massage](/writings/what-is-swedish-massage/), targeted neuromuscular work, [Myofascial Release](/writings/what-is-myofascial-therapy/), and active joint mobilization to help you achieve your athletic and fitness goals. Whether you are addressing [adductor and hip stabilizer imbalances](/conditions/hip-pain/the-overlooked-hipsters-the-adductors/) or optimizing your [daily walking and running routine](/writings/getting-your-steps-in/), targeted bodywork accelerates recovery.
 
@@ -34,4 +34,3 @@ Throughout my career, I have worked with Olympic-level and professional athletes
 [Book Your Sports Massage](https://www.vagaro.com/cl/EhRsgJ64qTjDv9EAGKIYWT9DFRFW1R5-pf5EU2IP~A4=)
 
 Sports Massage will help you recover faster, increase your mobility, and reduce the chance of repetitive strain injury.
-

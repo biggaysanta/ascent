@@ -1,10 +1,10 @@
 ---
 title: "Shoulder Pain, Part 2: Supraspinatus"
 date: "2016-08-11"
-categories: 
+categories:
   - "anatomy"
   - "massage"
-tags: 
+tags:
   - "deep-tissue"
   - "massage"
   - "pbmt"
@@ -16,8 +16,6 @@ tags:
   - "supraspinatus"
   - "trigger-points"
 ---
-
-
 
 ## Shoulder Pain, Part 2: The Tricksy Supraspinatus
 
@@ -43,6 +41,6 @@ The best treatment for supraspinatus trigger points is deep focused trigger poin
 
 Of course, a therapeutic bodyworker is also going to know the other muscles that could potentially be involved with shoulder or elbow pain, so if you can, book an appointment to get the thorough care you deserve!
 
-If you are experiencing shoulder or elbow pain, **please call me at 916-534-8772 or [book online anytime.](http://t.umblr.com/redirect?z=http%3A%2F%2Fspab.kr%2Fsparkmassage&t=MjY0Njc0MDU1NGE3ZmVhYWU0MDJhNzdlMDNhYTQ5MDY5NjBhOGEyMSx0MThyemNRQg%3D%3D)**  
+If you are experiencing shoulder or elbow pain, **please call me at 916-534-8772 or [book online anytime.](http://t.umblr.com/redirect?z=http%3A%2F%2Fspab.kr%2Fsparkmassage&t=MjY0Njc0MDU1NGE3ZmVhYWU0MDJhNzdlMDNhYTQ5MDY5NjBhOGEyMSx0MThyemNRQg%3D%3D)**
 
 You can be pain free and feel great!

@@ -1,5 +1,4 @@
-{{ $related := .Site.RegularPages.Related . | first 5 }}
-{{ with $related }}
+{{ $related := .Site.RegularPages.Related . | first 5 }} {{ with $related }}
 <aside class="widget-related-content">
   <div class="widget-header">
     <h3 class="widget-title">Related Content</h3>

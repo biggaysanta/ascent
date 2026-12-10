@@ -1,7 +1,7 @@
 ---
 title: "The Power of Touch, Especially for Men"
 date: "2017-12-18"
-categories: 
+categories:
   - "massage"
 aliases:
   - /tag/hugs/
@@ -18,8 +18,6 @@ Touch is the first, and perhaps most profound, language we learn when we’re ve
 
 > The more platonic touch we have in the world, the more peace we’d have. More bonobo, less chimpanzee.
 
-For men especially, finding safe, grounded environments to receive therapeutic touch is crucial for long-term emotional and physical wellness. Remember that [you deserve it](/writings/you-deserve-it/)—taking time for self-care is a mark of strength, not weakness. 
+For men especially, finding safe, grounded environments to receive therapeutic touch is crucial for long-term emotional and physical wellness. Remember that [you deserve it](/writings/you-deserve-it/)—taking time for self-care is a mark of strength, not weakness.
 
 Experience the restorative benefits of therapeutic touch through our signature [Tidal Wave Swedish Relaxation Massage](/services/relaxation/). All sessions are conducted under strict [professional draping and appointment policies](/about/appointment-policies/) to ensure your complete comfort, modesty, and peace of mind.
-
-

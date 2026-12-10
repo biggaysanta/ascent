@@ -1,10 +1,10 @@
 ---
 title: "Shoulder Pain, Part 3: Subscapularis"
 date: "2016-07-18"
-categories: 
+categories:
   - "anatomy"
   - "massage"
-tags: 
+tags:
   - "deep-tissue-massage"
   - "massage"
   - "myofascial-pain-syndrome"
@@ -19,8 +19,6 @@ aliases:
   - /shoulder-pain-subscapularis/
   - /pages/shoulder/shoulder-pain-subscapularis/
 ---
-
-
 
 ## Subscapularis – The Deep Trickster
 

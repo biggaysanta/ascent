@@ -3,7 +3,6 @@ title: "Appointment Policies"
 date: "2023-06-18"
 coverImage: "pexels-photo-7954867.jpeg"
 author: "Paul P. V. Brown, CMT"
-
 ---
 
 I value **communication over non-communication**, and am willing to be somewhat flexible with clients once they have an established relationship with me. But in general, these are my appointment policies:
@@ -19,7 +18,7 @@ If you do not show up for your appointment by the 15 minute late mark, I will co
 
 #### Rescheduling Policy
 
-If you need to reschedule, you have until 4 hours before the start time of the appointment.  After that, it'll be a late reschedule fee of 50% of session fee.
+If you need to reschedule, you have until 4 hours before the start time of the appointment. After that, it'll be a late reschedule fee of 50% of session fee.
 
 #### Late Policy
 
@@ -27,4 +26,4 @@ Sessions start on time, and end on time. If I am late, the session will be exten
 
 #### Secret Handshake Club Members
 
-If you are a member of the Secret Handshake Club, these policies also apply to you. I will bill you as above, but at the discounted rate.  You will not lose your member benefit massage, and may still redeem it as long as the billing period has not closed.
+If you are a member of the Secret Handshake Club, these policies also apply to you. I will bill you as above, but at the discounted rate. You will not lose your member benefit massage, and may still redeem it as long as the billing period has not closed.

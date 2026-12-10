@@ -5,7 +5,7 @@
   --color-ruby: oklch(55% 0.25 25);
   --color-emerald: oklch(55% 0.15 155);
   --color-gold: oklch(85% 0.18 65);
-  --color-aquamarine: oklch(75% 0.10 215);
+  --color-aquamarine: oklch(75% 0.1 215);
   --color-amethyst: oklch(60% 0.16 300);
   --color-sapphire: oklch(45% 0.14 270);
   --color-steel: oklch(55% 0.04 250);
@@ -19,5 +19,4 @@
   --color-charcoal: oklch(25% 0 0);
   /* Additional system colors */
   --color-scrim: oklch(0% 0 0 / 0.32);
-
 }

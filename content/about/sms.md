@@ -46,4 +46,3 @@ If you have any questions about your data or our privacy practices, please visit
 **Messaging Terms Changes**
 
 We reserve the right to change or terminate our messaging program at any time. We also reserve the right to update these Messaging Terms at any time. Such changes will be effective immediately upon posting. Your continued enrollment following such changes shall constitute your acceptance of such changes
-

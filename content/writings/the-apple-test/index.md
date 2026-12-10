@@ -14,12 +14,12 @@ tags:
   - "body-awareness"
 aliases:
   - /the-apple-test/
-  - /the-apple-test 
+  - /the-apple-test
 ---
 
 ## What is The Apple Test?
 
-Think about picking up an apple from a basket. On the surface, the skin might look smooth, but when you press gently with your thumb, you discover hidden softness, tension, or bruising beneath the skin. 
+Think about picking up an apple from a basket. On the surface, the skin might look smooth, but when you press gently with your thumb, you discover hidden softness, tension, or bruising beneath the skin.
 
 **The Apple Test** is a simple, 30-second somatic check-in for your own nervous system. It is an intentional pause to evaluate the connection between your mental state and where your body is quietly absorbing that stress.
 
@@ -32,12 +32,15 @@ When life speeds up, our minds often run on autopilot, completely ignoring the p
 You can do this anytime—at your desk, before getting out of your car, or right before bed:
 
 ### 1. The Jaw and Tongue Check
+
 Unclench your teeth. Is your tongue pressed against the roof of your mouth? Are your masseters tight? Jaw clenching is one of the earliest signs of emotional overload and mental strain, often triggering [tension headaches and cranial pressure](/conditions/headaches/).
 
 ### 2. The Shoulder Drop
+
 Take a slow, deep breath in, and as you exhale, notice where your shoulders are. Did they drop an inch or two? Chronic mental stress causes our trapezius and levator scapulae muscles to hold our shoulders in a perpetual shrug of vigilance. Unloading this tension is critical to preventing [severe neck and shoulder pain](/conditions/shoulder-and-neck-pain/).
 
 ### 3. The Diaphragmatic Breath Test
+
 Place one hand on your chest and one on your belly. When you breathe, does only your upper chest rise? Shallow chest breathing keeps your sympathetic "fight or flight" nervous system active. Deep belly breathing immediately signals safety to your vagus nerve.
 
 ---

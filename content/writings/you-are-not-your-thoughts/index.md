@@ -1,9 +1,9 @@
 ---
 title: "You are not your thoughts"
 date: "2023-05-16"
-categories: 
+categories:
   - "answer-a-question"
-tags: 
+tags:
   - "dailyprompt"
   - "dailyprompt-1937"
 ---
@@ -21,5 +21,3 @@ Storm rages and shakesTornadoes and hurricanesCannot harm the sky
 Remember that you are not your emotions nor your thoughts; they are but fleeting moments of your life. When negative thought loops feel overwhelming in your body, practicing a mindful [somatic body scan](/conditions/anxiety-and-depression/my-depression-and-anxiety-strategy/#body-scan) or booking a calming [relaxation massage session](/services/relaxation/) can help physically ground your awareness back into the present moment.
 
 I bid you peace.
-
-

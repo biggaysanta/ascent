@@ -1,6 +1,5 @@
-{{- if .IsHome }}
-    {{- with .Site.Params.business }}
-    <script type="application/ld+json">
+{{- if .IsHome }} {{- with .Site.Params.business }}
+<script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@graph": [
@@ -105,5 +104,4 @@
         ]
     }
     </script>
-    {{- end }}
-{{- end }}
+{{- end }} {{- end }}

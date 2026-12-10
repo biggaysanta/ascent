@@ -5,22 +5,23 @@ draft: false
 slug: "tension-headache-causes-myofascial-relief"
 description: "Discover the muscular causes behind tension-type headaches. Learn how suboccipital and cervicothoracic release provides lasting relief."
 categories:
-- "Clinical Insights"
-- "Headache Management"
+  - "Clinical Insights"
+  - "Headache Management"
 tags:
-- "tension headache"
-- "myofascial release"
-- "trigger points"
-- "suboccipital release"
-- "cervical spine"
+  - "tension headache"
+  - "myofascial release"
+  - "trigger points"
+  - "suboccipital release"
+  - "cervical spine"
 author: "Paul Brown, CMT"
 cta-booking-url: "[PLACEHOLDER_BOOKING_URL]"
 cta-egift-url: "[PLACEHOLDER_EGIFT_URL]"
 business-address: "[PLACEHOLDER_BUSINESS_ADDRESS]"
 related-posts:
-- "headache-pressure-points-acupressure-myofascial"
-- "neck-massage-cervicogenic-headache-relief"
+  - "headache-pressure-points-acupressure-myofascial"
+  - "neck-massage-cervicogenic-headache-relief"
 ---
+
 Unraveling the Iron Band: Understanding and Treating Tension-Type Headaches
 Few sensory experiences are as ubiquitously unwelcome as the sensation that someone has carefully adjusted a vice around your cranium and
 spent the afternoon slowly tightening it. This is the hallmark of the tension-type headache (TTH)—the undisputed workhorse of primary headache
@@ -84,41 +85,42 @@ Tension-Type Headache: Circumferential Band Pressure &amp; Temporal Compression
 The Primary Muscular Culprits
 When treating tension headaches from a clinical bodywork perspective, we focus on specific muscular structures whose trigger points refer pain in
 patterns that mirror a tension headache:
+
 1. Musculus Trapezius (Upper Trapezius): The massive, kite-shaped muscle spanning your upper back and neck. Trigger points in the superior
-fibers refer a classic "shepherd’s crook" pain pattern—ascending up the lateral aspect of the neck, hooking behind the ear, and settling into the
-temple.
+   fibers refer a classic "shepherd’s crook" pain pattern—ascending up the lateral aspect of the neck, hooking behind the ear, and settling into the
+   temple.
 2. Musculus Sternocleidomastoideus (SCM / Sternocleidomastoid): Running from the sternum and clavicle up to the mastoid process behind
-the ear. Its clavicular and sternal heads can refer pain across the forehead, deep into the eye socket, and over the crown of the scalp.
+   the ear. Its clavicular and sternal heads can refer pain across the forehead, deep into the eye socket, and over the crown of the scalp.
 3. Musculi Suboccipitales (Suboccipital Group): Comprising four small, vital pairs of muscles (rectus capitis posterior major/minor, obliquus
-capitis superior/inferior) situated at the base of the skull. When chronically shortened, they compress the greater occipital nerve (nervus
-occipitalis major) and radiate deep, helmet-like pain forward over the cranium.
+   capitis superior/inferior) situated at the base of the skull. When chronically shortened, they compress the greater occipital nerve (nervus
+   occipitalis major) and radiate deep, helmet-like pain forward over the cranium.
 4. Musculus Temporalis (Temporalis): The broad, fan-shaped chewing muscle covering your temples. Hypertonicity here creates localized
-temporal throbbing and referred pain into the upper teeth and eyebrow ridge.
-Scientific Evidence for Manual Therapy
-Clinical literature increasingly highlights myofascial intervention as a primary defense against tension headaches. A systematic review published in
-the Journal of Manual & Manipulative Therapy demonstrated that targeted soft-tissue therapy dramatically reduces both the frequency and intensity
-of chronic tension-type headaches by addressing pericranial muscle tenderness (Fernández-de-las-Peñas et al., 2006). Furthermore, research
-published in Cephalalgia confirmed that trigger points in the neck and shoulder muscles are significantly more prevalent in tension headache
-sufferers than in healthy controls (Ge et al., 2007).
-How Paul Brown, CMT, Clears the Path to Relief
-A standard relaxation massage feels pleasant, but chronic tension headaches rarely yield to superficial rubbing. As a Master Massage Therapist
-specializing in Advanced Myofascial Release (MFR), my approach targets the fascial architecture—the continuous, tough web of connective tissue
-that wraps and penetrates every muscle.
-When fascia becomes restricted due to postural stress, trauma, or repetitive strain, it exerts tensile pressure up to 2,000 pounds per square inch on
-underlying pain-sensitive structures. In a clinical session focused on tension headaches, I utilize:
-Sustained, Low-Load Stretch: Applying precise, gentle, and continuous pressure to restricted fascial planes around the thoracic spine, neck,
-and cranial base for 3 to 5 minutes at a time, allowing the tissue to undergo "creep"—a physical phase transition from a solid, gelled state to a
-fluid state.
-Suboccipital Decompression: Gently cradling the occiput to open the tight space between the atlas vertebra ( C
-1
-) and the base of the skull,
-releasing nerve entrapments.
-Intra-Oral and Temporal Release: Addressing the musculus temporalis and musculus pterygoideus (pterygoid muscles) to eliminate jaw
-tension that feeds directly into cranial pressure.
-By systematically unwinding these fascial restrictions rather than forcing muscles to relax through aggressive pressure, we restore structural
-alignment, restore microcirculation, and turn off the chronic pain signals driving your headaches.
-If you are ready to address the mechanical root of your head pain, you can schedule a clinical session at my Sacramento studio at
-[PLACEHOLDER_BUSINESS_ADDRESS].
-For details on self-care techniques between sessions, see our companion guide on Headache Pressure Points: Targeted Self-Care Strategies. If
-your head pain originates specifically at the base of your skull, explore our deep-dive into Neck Massage for Cervicogenic and Suboccipital Relief.
-Ready to break the cycle? Book your clinical myofascial session online or purchase an eGift card for a loved one.
+   temporal throbbing and referred pain into the upper teeth and eyebrow ridge.
+   Scientific Evidence for Manual Therapy
+   Clinical literature increasingly highlights myofascial intervention as a primary defense against tension headaches. A systematic review published in
+   the Journal of Manual & Manipulative Therapy demonstrated that targeted soft-tissue therapy dramatically reduces both the frequency and intensity
+   of chronic tension-type headaches by addressing pericranial muscle tenderness (Fernández-de-las-Peñas et al., 2006). Furthermore, research
+   published in Cephalalgia confirmed that trigger points in the neck and shoulder muscles are significantly more prevalent in tension headache
+   sufferers than in healthy controls (Ge et al., 2007).
+   How Paul Brown, CMT, Clears the Path to Relief
+   A standard relaxation massage feels pleasant, but chronic tension headaches rarely yield to superficial rubbing. As a Master Massage Therapist
+   specializing in Advanced Myofascial Release (MFR), my approach targets the fascial architecture—the continuous, tough web of connective tissue
+   that wraps and penetrates every muscle.
+   When fascia becomes restricted due to postural stress, trauma, or repetitive strain, it exerts tensile pressure up to 2,000 pounds per square inch on
+   underlying pain-sensitive structures. In a clinical session focused on tension headaches, I utilize:
+   Sustained, Low-Load Stretch: Applying precise, gentle, and continuous pressure to restricted fascial planes around the thoracic spine, neck,
+   and cranial base for 3 to 5 minutes at a time, allowing the tissue to undergo "creep"—a physical phase transition from a solid, gelled state to a
+   fluid state.
+   Suboccipital Decompression: Gently cradling the occiput to open the tight space between the atlas vertebra ( C
+   1
+   ) and the base of the skull,
+   releasing nerve entrapments.
+   Intra-Oral and Temporal Release: Addressing the musculus temporalis and musculus pterygoideus (pterygoid muscles) to eliminate jaw
+   tension that feeds directly into cranial pressure.
+   By systematically unwinding these fascial restrictions rather than forcing muscles to relax through aggressive pressure, we restore structural
+   alignment, restore microcirculation, and turn off the chronic pain signals driving your headaches.
+   If you are ready to address the mechanical root of your head pain, you can schedule a clinical session at my Sacramento studio at
+   [PLACEHOLDER_BUSINESS_ADDRESS].
+   For details on self-care techniques between sessions, see our companion guide on Headache Pressure Points: Targeted Self-Care Strategies. If
+   your head pain originates specifically at the base of your skull, explore our deep-dive into Neck Massage for Cervicogenic and Suboccipital Relief.
+   Ready to break the cycle? Book your clinical myofascial session online or purchase an eGift card for a loved one.

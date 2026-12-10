@@ -36,14 +36,15 @@ Reversing the structural damage of text neck requires consistent, targeted mecha
 ```
 
 ### The McKenzie Cervical Retraction Drill
+
 This foundational exercise helps restore proper vertical alignment. Sit upright with your chest open. Look straight ahead, and pull your chin smoothly straight back—as if avoiding a punch—keeping your eyes level. Do not tilt your head down; keep it on a horizontal plane. Hold the retracted position for 3 seconds, then release. Perform 10 repetitions every two hours during screen sessions to break the forward flexion habit.
 
 ### Conscious Ergonomic Shifts
+
 When using a mobile device, raise your elbows to eye level rather than dropping your head to your lap. If you work in an office or study setting in the Sacramento area, position your primary computer monitors so that the top third of the screen sits exactly at eye level.
 
 ## Comprehensive Care and Local Support in Sacramento
 
-Text neck is a progressive condition that can lead to early cervical osteoarthritis and permanent flattening of the neck's natural curve if left unaddressed. For individuals living in Sacramento, local clinical bodywork offers an effective path to structural recovery. 
+Text neck is a progressive condition that can lead to early cervical osteoarthritis and permanent flattening of the neck's natural curve if left unaddressed. For individuals living in Sacramento, local clinical bodywork offers an effective path to structural recovery.
 
 At The Firelight Studio, we provide advanced posture assessments and targeted [Zero Point Advanced Myofascial Release](/services/pain-relief/#how-it-works) designed to lengthen shortened anterior scalene and pectoral structures while releasing inhibited posterior chains. If your forward-head posture has caused your neck to regularly lock up or catch when you move, incorporate the precise recovery drills found in [how to fix a stiff neck fast](/conditions/shoulder-and-neck-pain/how-to-fix-stiff-neck-fast/) and [neck pain when turning head](/conditions/shoulder-and-neck-pain/neck-pain-when-turning-head/). Investing in professional soft-tissue therapy and mindful ergonomic habits allows you to eliminate modern postural strain and protect your long-term spinal health.
-

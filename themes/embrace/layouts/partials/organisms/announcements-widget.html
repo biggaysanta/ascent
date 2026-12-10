@@ -1,6 +1,4 @@
-{{ with .Site.GetPage "/announcements" }}
-{{ $pages := .Pages }}
-{{ $total := len $pages }}
+{{ with .Site.GetPage "/announcements" }} {{ $pages := .Pages }} {{ $total := len $pages }}
 <aside
   id="announcements-widget"
   class="widget-announcements w-full mb-6"
@@ -47,9 +45,7 @@
   @mouseenter="stopAuto()"
   @mouseleave="interact()"
 >
-  <div
-    class="glass-panel-secondary rounded-2xl p-5"
-  >
+  <div class="glass-panel-secondary rounded-2xl p-5">
     <header class="widget-header mb-4 text-center">
       <h2 class="widget-title mb-2">{{ .Title }}</h2>
       {{ with .Content }}
@@ -58,8 +54,7 @@
     </header>
 
     <div class="widget-body flex flex-col gap-4">
-      {{ range $index, $page := $pages }}
-      {{ $pageNum := add $index 1 }}
+      {{ range $index, $page := $pages }} {{ $pageNum := add $index 1 }}
       <div
         x-data="{ expanded: false }"
         x-show="page === {{ $pageNum }}"
@@ -70,15 +65,20 @@
         class="flex flex-col items-center text-center glass-panel-card p-4 rounded-xl"
       >
         <h3 class="mb-2">{{ .Title }}</h3>
-        
-        <div class="mb-4 flex-grow prose" x-show="!expanded">{{ .Summary }}</div>
-        <div class="mb-4 flex-grow text-left max-w-none" x-show="expanded" x-cloak>{{ .Content }}</div>
 
-        {{ $learnUrl := or .Params.learnmoreurl .Params.learn_more_url }}
-        {{ if $learnUrl }}
-          <a href="{{ $learnUrl }}" class="glass-button-primary self-center font-bold">Learn More</a>
+        <div class="mb-4 flex-grow prose" x-show="!expanded">{{ .Summary }}</div>
+        <div class="mb-4 flex-grow text-left max-w-none" x-show="expanded" x-cloak>
+          {{ .Content }}
+        </div>
+
+        {{ $learnUrl := or .Params.learnmoreurl .Params.learn_more_url }} {{ if $learnUrl }}
+        <a href="{{ $learnUrl }}" class="glass-button-primary self-center font-bold">Learn More</a>
         {{ else if .Truncated }}
-          <button @click="expanded = !expanded; interact()" class="glass-button-primary self-center font-bold cursor-pointer" x-text="expanded ? 'Show Less' : 'Learn More'"></button>
+        <button
+          @click="expanded = !expanded; interact()"
+          class="glass-button-primary self-center font-bold cursor-pointer"
+          x-text="expanded ? 'Show Less' : 'Learn More'"
+        ></button>
         {{ end }}
       </div>
       {{ end }}
@@ -102,8 +102,7 @@
 
       <!-- Megaphone / Page Indicators -->
       <div class="flex items-center gap-2">
-        {{ range $index, $_ := $pages }}
-        {{ $pageNum := add $index 1 }}
+        {{ range $index, $_ := $pages }} {{ $pageNum := add $index 1 }}
         <button
           type="button"
           @click="interact({{ $pageNum }})"

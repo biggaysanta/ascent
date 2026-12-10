@@ -19,17 +19,21 @@ When an individual experiences a sudden catching or sharp pain when attempting t
 To resolve rotational neck restrictions, clinicians must determine whether the barrier is predominantly muscular or articular.
 
 ### Levator Scapulae Spasm
+
 The levator scapulae must lengthen eccentrically when the head is turned away from it. If the right levator scapulae is severely hypertonic, turning the head to the left will place that muscle under tension, triggering a sharp, protective pull at its insertion on the superior angle of the shoulder blade. For detailed recovery protocols for this specific unilateral presentation, cross-reference our article on [neck and shoulder pain on one side](/neck-shoulder-pain-one-side).
 
 ### Cervical Facet Lockout
-If the restriction is articular, the patient will feel a hard, localized physical stop or pinch directly on the *same* side they are turning toward. For example, turning right causes a sharp pinch at the right C4-C5 joint line. This occurs because the facet joint is failing to glide downward and backward properly. If this facet irritation begins to press on nearby nerve structures, it can transition into the sharp neurological symptoms outlined in our guide on [pinched nerve in neck symptoms](/pinched-nerve-neck-symptoms).
+
+If the restriction is articular, the patient will feel a hard, localized physical stop or pinch directly on the _same_ side they are turning toward. For example, turning right causes a sharp pinch at the right C4-C5 joint line. This occurs because the facet joint is failing to glide downward and backward properly. If this facet irritation begins to press on nearby nerve structures, it can transition into the sharp neurological symptoms outlined in our guide on [pinched nerve in neck symptoms](/pinched-nerve-neck-symptoms).
 
 ## Clinical Mobility Restoration Protocols
 
 Forcing the neck past a painful structural barrier will only cause further muscle guarding. Instead, utilize specialized, non-force mobilization techniques.
 
 ### Reciprocal Inhibition Mobilization
+
 This technique uses the body's own neurological wiring to relax a restricted muscle:
+
 1. Turn your head slowly toward the restricted side until you just reach the very first threshold of discomfort or tightness.
 2. Place your open palm against the opposite temple (the side you are turning away from).
 3. Gently press your head into your hand, as if trying to turn your head back to the center, while using your hand to completely prevent movement.

@@ -1,6 +1,5 @@
-
 - id: "release"
-  line1: "release" 
+  line1: "release"
   line2: "HEAL PAIN"
   line3: "Embrace freedom."
   line4: "advanced bodywork"
@@ -21,7 +20,7 @@
   line1: "refresh"
   line2: "THINK CLEARER"
   line3: "Center self."
-  line4:  "tidal wave relaxation massage"
+  line4: "tidal wave relaxation massage"
   image: "refresh.svg"
   text: "book"
   url: "link to noterro tidal wave"

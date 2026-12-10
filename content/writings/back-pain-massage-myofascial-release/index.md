@@ -1,9 +1,9 @@
 ---
 title: "Back Pain Massage: Myofascial Release Techniques"
 date: "2024-09-30"
-categories: 
+categories:
   - "technique"
-tags: 
+tags:
   - "back-pain"
   - "myofascial-release"
 coverImage: "Back-pain-man.png"
@@ -12,7 +12,7 @@ aliases:
   - /back-pain-massage-myofascial-release/
 ---
 
-## Back Pain Sucks! Let Paul Help! 
+## Back Pain Sucks! Let Paul Help!
 
 Tired of living with chronic back pain? Tried traditional treatments without much success? Myofascial release massage is the answer you've been searching for. In this blog post, let's learn about the world of myofascial release and how it provides effective relief for back pain.
 

@@ -5,22 +5,23 @@ draft: false
 slug: "massage-for-migraine-relief-myofascial-support"
 description: "Understand the vascular and neurological mechanisms of migraines and how specialized myofascial therapy supports headache management."
 categories:
-- "Clinical Insights"
-- "Headache Management"
+  - "Clinical Insights"
+  - "Headache Management"
 tags:
-- "migraine relief"
-- "myofascial release"
-- "trigeminovascular system"
-- "suboccipital release"
-- "craniosacral"
+  - "migraine relief"
+  - "myofascial release"
+  - "trigeminovascular system"
+  - "suboccipital release"
+  - "craniosacral"
 author: "Paul Brown, CMT"
 cta-booking-url: "[PLACEHOLDER_BOOKING_URL]"
 cta-egift-url: "[PLACEHOLDER_EGIFT_URL]"
 business-address: "[PLACEHOLDER_BUSINESS_ADDRESS]"
 related-posts:
-- "tension-headache-causes-myofascial-relief"
-- "neck-massage-cervicogenic-headache-relief"
+  - "tension-headache-causes-myofascial-relief"
+  - "neck-massage-cervicogenic-headache-relief"
 ---
+
 Beyond the Neurological Event: How Massage Supports Migraine Management
 To anyone who has experienced a full-blown migraine, equating it to a simple "bad headache" feels like comparing a hurricane to a brief spring
 shower. A migraine is a complex, neurovascular event characterized by severe, throbbing pain, sensory hypersensitivity, and systemic autonomic
@@ -31,18 +32,20 @@ migraine management. By eliminating structural triggers, balancing autonomic ner
 cranial blood vessels, clinical manual therapy can dramatically lower attack frequency and intensity.
 Signs, Symptoms, and Neurovascular Cascades
 Migraines typically evolve through distinct clinical phases:
+
 1. Prodrome: Subtle physiological shifts occurring hours or days before pain onset (neck stiffness, mood changes, food cravings, fatigue).
 2. Aura (present in ~25% of sufferers): Transient neurological disturbances, such as visual zig-zag lines (scotomas), tingling in the arm or face,
-or speech difficulty.
+   or speech difficulty.
 3. Attack Phase: Moderate to severe, throbbing, often unilateral pain centered over the temple, eye, or forehead. Exacerbated by routine
-physical activity and accompanied by photophobia (light sensitivity), phonophobia (sound sensitivity), and nausea.
+   physical activity and accompanied by photophobia (light sensitivity), phonophobia (sound sensitivity), and nausea.
 4. Postdrome: The "migraine hangover," leaving the individual feeling exhausted, foggy, and sore for 24 to 48 hours.
-Physiologically, a migraine involves the activation of the trigeminovascular system. Sensory nerve fibers originating from the trigeminal nerve
-(nervus trigeminus) release inflammatory neuropeptides—such as Calcitonin Gene-Related Peptide (CGRP) and Substance P—around intracranial
-blood vessels. This triggers localized neurogenic inflammation and vasodilation, resulting in the characteristic pulsing pain signal sent directly to the
-brain.
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="auto" role="img" aria-label
+   Physiologically, a migraine involves the activation of the trigeminovascular system. Sensory nerve fibers originating from the trigeminal nerve
+   (nervus trigeminus) release inflammatory neuropeptides—such as Calcitonin Gene-Related Peptide (CGRP) and Substance P—around intracranial
+   blood vessels. This triggers localized neurogenic inflammation and vasodilation, resulting in the characteristic pulsing pain signal sent directly to the
+   brain.
+   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="auto" role="img" aria-label
 <defs>
+
 <linearGradient id="bg-grad4" x1="0%" y1="0%" x2="100%" y2="100%">
 <stop offset="0%" stop-color="#1e1b4b" />
 <stop offset="100%" stop-color="#0f172a" />

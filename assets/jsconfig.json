@@ -1,9 +1,7 @@
 {
- "compilerOptions": {
-  "paths": {
-   "*": [
-    "..\\themes\\embrace\\assets\\*"
-   ]
+  "compilerOptions": {
+    "paths": {
+      "*": ["..\\themes\\embrace\\assets\\*"]
+    }
   }
- }
 }
