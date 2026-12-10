@@ -1,7 +1,7 @@
-$material-symbols-font-path: './' !default;
+$material-symbols-font-path: "./" !default;
 
 /* @see https://github.com/twbs/bootstrap/blob/main/scss/_functions.scss */
-@function material-symbols-str-replace($string, $search, $replace: '') {
+@function material-symbols-str-replace($string, $search, $replace: "") {
   $index: str-index($string, $search);
   @if $index {
     @return str-slice($string, 1, $index - 1) + $replace +
@@ -16,7 +16,7 @@ $material-symbols-font-path: './' !default;
 
 @mixin material-symbols-font($font-family) {
   $class-name: to-lower-case($font-family);
-  $class-name: material-symbols-str-replace($class-name, ' ', '-');
+  $class-name: material-symbols-str-replace($class-name, " ", "-");
   $font-file: $material-symbols-font-path + $class-name;
 
   @font-face {
@@ -24,7 +24,7 @@ $material-symbols-font-path: './' !default;
     font-style: normal;
     font-weight: 100 700;
     font-display: block;
-    src: url('#{$font-file}.woff2') format('woff2');
+    src: url("#{$font-file}.woff2") format("woff2");
   }
 
   .#{$class-name} {
@@ -42,6 +42,6 @@ $material-symbols-font-path: './' !default;
     -webkit-font-smoothing: antialiased; // Support for all WebKit browsers
     -moz-osx-font-smoothing: grayscale; // Support for Firefox
     text-rendering: optimizeLegibility; // Support for Safari and Chrome
-    font-feature-settings: 'liga'; // Support for IE
+    font-feature-settings: "liga"; // Support for IE
   }
 }
